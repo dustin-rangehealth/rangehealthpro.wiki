@@ -1,6 +1,14 @@
 # Getting Started
 
-If this is the first time you have visited the site, you will need to first sign up for an account. To sign up for a new account, click the 'Create an account' button at the bottom of the page. On the signup page, enter your Full Name (ie. your display name, that will be presented to other users) and Email Address.
+If this is the first time you have visited the site, you will need to first sign up for an account. To sign up for a new account, click the 'Create an account' button at the bottom of the page.
+
+![Something](./pic/pic1s.png =250x)
+
+[![Foo](/images/nav_logo7.png)](/images/)
+
+[rh login]
+
+On the signup page, enter your Full Name (ie. your display name, that will be presented to other users) and Email Address.
 
 [rh signup]
 
@@ -8,10 +16,12 @@ Last, create a new passphrase for your account that meets the passphrase require
 
 [rh signup passphrase rules]
 
-By default, your passphrase will be hidden from view to prevent it from being seen by additional onlookers. If you are in a private location or can otherwise conceal your screen, you can display your passphrase as plain-text by clicking the 'eye' button to the right of the passphrase field. Displaying your passphrase will allow you to double-check that it is, in fact, consistent with your desired value.
+By default, your passphrase will be hidden from view to prevent it from being seen by additional onlookers. If you are in a private location or can otherwise conceal your screen, you can display your passphrase as plain-text by clicking the 'eye' button to the right of the passphrase field. Displaying your passphrase will allow you to double-check that it is, in fact, consistent with your desired value. Then, click 'Sign Up' to complete your registration.
 
 [rh signup completed]
 
-TODO: Get an email and do stuff.
+You will receive an email requesting that you confirm you
+
+[rh confirm email]
 
 NOTE: if you receive this email, and you DID NOT initiate the sign up process, DO NOT confirm the email address. Report the incident to support@rangehealth.com
