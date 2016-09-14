@@ -12,17 +12,18 @@ _(Click for larger view)_ </a>
 
 Last, create a new passphrase for your account that meets the passphrase requirements. For additional information that will help you create a secure, memorable passphrase, click on 'Learn more about passphrases' directly below the passphrase requirements.
 
-[rh signup passphrase rules]
+<a href="images/lg/rh signup passphrase rules.png">[[images/thumbnails/rh signup passphrase rules_tn.jpg]]
+_(Click for larger view)_ </a>
 
 By default, your passphrase will be hidden from view to prevent it from being seen by additional onlookers. If you are in a private location or can otherwise conceal your screen, you can display your passphrase as plain-text by clicking the 'eye' button to the right of the passphrase field. Displaying your passphrase will allow you to double-check that it is, in fact, consistent with your desired value. Then, click 'Sign Up' to complete your registration.
 
-[rh signup completed]
+<a href="images/lg/rh signup completed.png">[[images/thumbnails/rh signup completed_tn.jpg]]
+_(Click for larger view)_ </a>
 
-You will receive an email requesting that you confirm you
+You will receive an email to confirm you have access to the account. NOTE: if you receive this email, and you DID NOT initiate the sign up process, DO NOT confirm the email address. Report the incident to support@rangehealth.com
 
-[rh confirm email]
-
-NOTE: if you receive this email, and you DID NOT initiate the sign up process, DO NOT confirm the email address. Report the incident to support@rangehealth.com
+<a href="images/lg/rh confirm email.png">[[images/thumbnails/rh confirm email_tn.jpg]]
+_(Click for larger view)_ </a>
 
 <a href="images/lg/*.png">[[images/thumbnails/*_tn.jpg]]
 _(Click for larger view)_ </a>
