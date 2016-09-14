@@ -23,3 +23,6 @@ You will receive an email requesting that you confirm you
 [rh confirm email]
 
 NOTE: if you receive this email, and you DID NOT initiate the sign up process, DO NOT confirm the email address. Report the incident to support@rangehealth.com
+
+<a href="images/lg/*.png">[[images/thumbnails/*_tn.jpg]]
+_(Click for larger view)_ </a>
