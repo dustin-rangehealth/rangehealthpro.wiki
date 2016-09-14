@@ -1,2 +1,1 @@
-**RangeHealth 2016**
-[RangeHealthPro](http://rangehealthpro.com)
+**RangeHealth 2016** | [RangeHealthPro](http://rangehealthpro.com)
