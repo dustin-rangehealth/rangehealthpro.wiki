@@ -1,10 +1,14 @@
+<a href="images/lg/*.png">[[images/thumbnails/*_tn.jpg]]
+_(Click for larger view)_ </a>
+
+
 ## Contents
-1. <a href="#create">Creating an Account</a>
-1. <a href="#login">Logging in</a>
-1. <a href="#forgot">Reset your Password</a>
+1. <a href="#create">Creating An Account</a>
+1. <a href="#login">Logging In</a>
+1. <a href="#forgot">Resetting Your Password</a>
 
 <a name="create" />
-## Creating an Account
+## Creating An Account
 
 If this is the first time you have visited the site, you will need to first sign up for an account. To sign up for a new account, click the 'Create an account' button at the bottom of the page.
 
@@ -31,5 +35,24 @@ You will receive an email to confirm you have access to the account. NOTE: if yo
 <a href="images/lg/rh confirm email.png">[[images/thumbnails/rh confirm email_tn.jpg]]
 _(Click for larger view)_ </a>
 
-<a href="images/lg/*.png">[[images/thumbnails/*_tn.jpg]]
-_(Click for larger view)_ </a>
+Clicking 'Confirm Your Email' will complete the registration process, and allow you login to your new account.
+
+[rh account confirmed]
+
+<a name="login" />
+## Logging In
+
+When presented with the login screen, enter your registered credentials and click 'Log in'. If you have not registered previously, see <a href="#create">Creating An Account</a> above.
+
+[rh login 2]
+
+### Errors
+
+Entering incorrect credentials will result in an error message - correct your credentials and try again. Subsequent invalid entries will generate an additional warning that you may be locked out of your account. At this point, you may need to consider resetting your account passphrase (see <a href="#forgot">Reset Your Password</a> below). NOTE: Five invalid login attempts will result in account lockout for a period of time between 15-30 minutes.
+
+[rh login failure]
+[rh login failure 2]
+
+## Resetting Your Password
+
+In the event that you believe you have forgotten your password, click on the 
