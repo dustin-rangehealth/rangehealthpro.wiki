@@ -1,6 +1,6 @@
 * [Home](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Home)
-* [Home](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Home)
-* [Home](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Home)
+* [Getting Started](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Getting-Started)
+* [Account Configuration](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Account-Configuration)
 * [Home](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Home)
 * [Home](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Home)
 * [Home](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Home)
