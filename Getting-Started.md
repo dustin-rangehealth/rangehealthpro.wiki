@@ -25,11 +25,17 @@ Last, create a new passphrase for your account that meets the passphrase require
 <a href="images/lg/rh signup passphrase rules.png">[[images/thumbnails/rh signup passphrase rules_tn.jpg]]
 _(Click for larger view)_ </a>
 
-[rh passphrase info]
+<a href="images/lg/rh passphrase info.png">[[images/thumbnails/rh passphrase info_tn.jpg]]
+_(Click for larger view)_ </a>
 
 By default, your passphrase will be hidden from view to prevent it from being seen by additional onlookers. If you are in a private location or can otherwise conceal your screen, you can display your passphrase as plain-text by clicking the 'eye' button to the right of the passphrase field. Displaying your passphrase will allow you to double-check that it is, in fact, consistent with your desired value. When you are satisfied with your entries for name, email, and passphrase, click 'Sign Up' to complete your registration.
 
 <a href="images/lg/rh signup completed.png">[[images/thumbnails/rh signup completed_tn.jpg]]
+_(Click for larger view)_ </a>
+
+If successful, you will be presented with a message displaying the registered email address. Double-check at this point that the email displayed matches your email address. If it does not, contact support@rangehealth.com for further assistance.
+
+<a href="images/lg/rh registration successful.png">[[images/thumbnails/rh registration successful_tn.jpg]]
 _(Click for larger view)_ </a>
 
 You will receive an email to confirm you have access to the account. NOTE: if you receive this email, and you DID NOT initiate the sign up process, DO NOT confirm the email address. Report the incident to support@rangehealth.com
@@ -39,35 +45,42 @@ _(Click for larger view)_ </a>
 
 Clicking 'Confirm Your Email' will complete the registration process, and allow you login to your new account.
 
-[rh account confirmed]
+<a href="images/lg/rh account confirmed.png">[[images/thumbnails/rh account confirmed_tn.jpg]]
+_(Click for larger view)_ </a>
 
 <a name="login" />
 ## Logging In
 
 When presented with the login screen, enter your registered credentials and click 'Log in'. If you have not registered previously, see <a href="#create">Creating An Account</a> above.
 
-[rh login 2]
+<a href="images/lg/rh login 2.png">[[images/thumbnails/rh login 2_tn.jpg]]
+_(Click for larger view)_ </a>
 
 ### Errors
 
 Entering incorrect credentials will result in an error message - correct your credentials and try again. Subsequent invalid entries will generate an additional warning that you may be locked out of your account. At this point, you may need to consider resetting your account passphrase (see <a href="#forgot">Reset Your Password</a> below). NOTE: Five invalid login attempts will result in account lockout for a period of time between 15-30 minutes.
 
-[rh login failure]
-[rh login failure 2]
+<a href="images/lg/rh login failure.png">[[images/thumbnails/rh login failure_tn.jpg]]
+_(Click for larger view)_ </a>
+
+<a href="images/lg/rh login failure 2.png">[[images/thumbnails/rh login failure 2_tn.jpg]]
+_(Click for larger view)_ </a>
 
 ## Resetting Your Password
 
 In the event that you believe you have forgotten your password, click on the 'Forgot Password?' option from the login screen. When presented with the 'Forgot your passphrase?' form, enter the email address of your registered account and click 'Send Reset Message'. 
 
-[rh forgot password completed]
+<a href="images/lg/rh forgot password completed.png">[[images/thumbnails/rh forgot password completed_tn.jpg]]
+_(Click for larger view)_ </a>
 
 NOTE: If you have not successfully registered this email in the past, you will not receive an email despite the message saying that an email has been sent. In this case, it is possible that the email you registered was different from the one you have entered, or was typed incorrectly. To recover the original email used, search your email history, then return to reset the passphrase for the correct account.
 
 You will receive an email asking you to reset your passphrase. Click 'Reset Your Passphrase' to continue. NOTE: If you DID NOT initiate the password reset, DO NOT click the button. Instead, report the incident to support@rangehealth.com
 
-[rh password reset email]
+<a href="images/lg/rh password reset email.png">[[images/thumbnails/rh password reset email_tn.jpg]]
+_(Click for larger view)_ </a>
 
 Clicking the reset button will take you to the passphrase reset form in your browser. The email address field will already be defaulted to your email. Enter a new passphrase, following the same rules for a strong passphrase as described above. When you are satisfied with the new passphrase, click the 'Confirm' button to complete the process.
 
-[rh reset passphrase filled in 2]
-
+<a href="images/lg/rh reset passphrase filled in 2.png">[[images/thumbnails/rh reset passphrase filled in 2_tn.jpg]]
+_(Click for larger view)_ </a>
