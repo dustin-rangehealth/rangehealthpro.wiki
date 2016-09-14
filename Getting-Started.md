@@ -2,6 +2,9 @@
 
 If this is the first time you have visited the site, you will need to first sign up for an account. To sign up for a new account, click the 'Create an account' button at the bottom of the page.
 
+<a href="images/lg/rh login.png">[[images/thumbnail/rh login.jpg]]
+_(Click for larger view)_ </a>
+
 [[/images/rhpro-wiki.png|frame|alt=Here's the logo|width=250px]]
 
 [rh login]
