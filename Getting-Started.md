@@ -6,6 +6,7 @@ _(Click for larger view)_ </a>
 1. <a href="#create">Creating An Account</a>
 1. <a href="#login">Logging In</a>
 1. <a href="#forgot">Resetting Your Password</a>
+1. <a href="#first">First Login</a>
 
 <a name="create" />
 ## Creating An Account
@@ -66,6 +67,7 @@ _(Click for larger view)_ </a>
 <a href="images/lg/rh login failure 2.png">[[images/thumbnails/rh login failure 2_tn.jpg]]
 _(Click for larger view)_ </a>
 
+<a name="forgot" />
 ## Resetting Your Password
 
 In the event that you believe you have forgotten your password, click on the 'Forgot Password?' option from the login screen. When presented with the 'Forgot your passphrase?' form, enter the email address of your registered account and click 'Send Reset Message'. 
@@ -83,4 +85,13 @@ _(Click for larger view)_ </a>
 Clicking the reset button will take you to the passphrase reset form in your browser. The email address field will already be defaulted to your email. Enter a new passphrase, following the same rules for a strong passphrase as described above. When you are satisfied with the new passphrase, click the 'Confirm' button to complete the process.
 
 <a href="images/lg/rh reset passphrase filled in 2.png">[[images/thumbnails/rh reset passphrase filled in 2_tn.jpg]]
+_(Click for larger view)_ </a>
+
+
+<a name="first" />
+## First Login
+
+On first login to the application, you will be presented with a blank dashboard outlining the most important functions of the application, including messaging and medical record updates. The next section will help get you up and running by customizing your profile, sending your first message and collaborating with a patient's medical record.
+
+<a href="images/lg/first login.png">[[images/thumbnails/first login_tn.jpg]]
 _(Click for larger view)_ </a>
