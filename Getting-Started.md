@@ -1,4 +1,10 @@
-# Getting Started
+## Contents
+1. <a href="#create">Creating an Account</a>
+1. <a href="#login">Logging in</a>
+1. <a href="#forgot">Reset your Password</a>
+
+<a name="create" />
+## Creating an Account
 
 If this is the first time you have visited the site, you will need to first sign up for an account. To sign up for a new account, click the 'Create an account' button at the bottom of the page.
 
