@@ -12,33 +12,43 @@ _(Click for larger view)_ </a>
 <a href="images/lg/rh edit profile 3.png">[[images/thumbnails/rh edit profile 3_tn.jpg]]
 _(Click for larger view)_ </a>
 
-
 ## Request membership
 
-[rh orgs not connected]
+<a href="images/lg/rh orgs not connected.png">[[images/thumbnails/rh orgs not connected_tn.jpg]]
+_(Click for larger view)_ </a>
 
-[rh orgs connected]
+<a href="images/lg/rh orgs connected.png">[[images/thumbnails/rh orgs connected_tn.jpg]]
+_(Click for larger view)_ </a>
 
-[rh org private]
+<a href="images/lg/rh org private.png">[[images/thumbnails/rh org private_tn.jpg]]
+_(Click for larger view)_ </a>
 
-[rh org member action menu]
+<a href="images/lg/rh org member action menu.png">[[images/thumbnails/rh org member action menu_tn.jpg]]
+_(Click for larger view)_ </a>
 
 ## Access a patient record
 
-request from who?
+Request from who?
 
-[rh new message request patient access 2]
+<a href="images/lg/rh new message request patient access 2.png">[[images/thumbnails/rh new message request patient access 2_tn.jpg]]
+_(Click for larger view)_ </a>
 
-[rh sent messages]
+<a href="images/lg/rh sent messages.png">[[images/thumbnails/rh sent messages_tn.jpg]]
+_(Click for larger view)_ </a>
 
-[rh request list]
+<a href="images/lg/rh request list.png">[[images/thumbnails/rh request list_tn.jpg]]
+_(Click for larger view)_ </a>
 
-[rh message reply]
+<a href="images/lg/rh message reply.png">[[images/thumbnails/rh message reply_tn.jpg]]
+_(Click for larger view)_ </a>
 
-[rh toolbar request menu]
+<a href="images/lg/rh toolbar request menu.png">[[images/thumbnails/rh toolbar request menu_tn.jpg]]
+_(Click for larger view)_ </a>
 
-[rh record no permissions]
+<a href="images/lg/rh record no permissions.png">[[images/thumbnails/rh record no permissions_tn.jpg]]
+_(Click for larger view)_ </a>
 
 Send a message requesting increased permissions to view notes.
 
-[rh record w notes]
+<a href="images/lg/rh record w notes.png">[[images/thumbnails/rh record w notes_tn.jpg]]
+_(Click for larger view)_ </a>
