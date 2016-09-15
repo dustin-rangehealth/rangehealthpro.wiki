@@ -61,7 +61,7 @@ _(Click for larger view)_ </a>
 
 ### Errors
 
-Entering incorrect credentials will result in an error message - correct your credentials and try again. Subsequent invalid entries will generate an additional warning that you may be locked out of your account. At this point, you may need to consider resetting your account passphrase (see <a href="#forgot">Reset Your Password</a> below). NOTE: Five invalid login attempts will result in account lockout for a period of time between 15-30 minutes.
+Entering incorrect credentials will result in an error message - correct your credentials and try again. Subsequent invalid entries will generate an additional warning indicating that you may be locked out of your account. At this point, you may need to consider resetting your account passphrase (see <a href="#forgot">Reset Your Password</a> below). NOTE: Five invalid login attempts will result in account lockout for a period of time between 15-30 minutes.
 
 <a href="images/lg/rh login failure.png">[[images/thumbnails/rh login failure_tn.jpg]]
 _(Click for larger view)_ </a>
