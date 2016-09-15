@@ -1,6 +1,6 @@
 # Account setup
 
-<a href="images/lg/rh edit profile.png">[[images/thumbnails/rh edit profile_tn.jpg]]
+<a href="images/lg/rh edit profile.png">[[images/thumbnails/rh edit profile _tn.jpg]]
 _(Click for larger view)_ </a>
 
 ## Edit profile
