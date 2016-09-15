@@ -13,6 +13,4 @@ _(Click for larger view)_ </a>
 <a href="images/lg/rh edit profile 3.png">[[images/thumbnails/rh edit profile 3_tn.jpg]]
 _(Click for larger view)_ </a>
 
-[rh edit profile 3]
-
 ## Access a patient record
