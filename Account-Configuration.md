@@ -35,7 +35,7 @@ The next step in configuring your account is gaining membership to the appropria
 <a href="images/lg/rh orgs not connected.png">[[images/thumbnails/rh orgs not connected_tn.jpg]]
 _(Click for larger view)_ </a>
 
-Find your desired organization and click 'View'. Assuming you have not already been granted membership, this organization will be marked private for your user account. 
+Find your desired organization and click 'View'. Assuming you have not already been granted membership, this organization will be marked private for your user account. If you are certain this is your organization, click 'Request to Join'. The organizational administrator will be contacted with your request. When the administrator has accepted or rejected your request, expect to receive a message response. If you have enabled email notifications, you will receive an email when the message arrives.
 
 <a href="images/lg/rh org private.png">[[images/thumbnails/rh org private_tn.jpg]]
 _(Click for larger view)_ </a>
