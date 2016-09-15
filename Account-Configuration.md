@@ -14,10 +14,16 @@ _(Click for larger view)_ </a>
 
 ### Two-step Verification
 
-This section provides options for changing your authentication method. First, should you need to change your passphrase at any time, you may do so by selecting 'Change', and following the steps. These steps will mirror the process for reseting your passphrase, discussed [here](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Getting-Started#forgot). 
+This section provides options for changing your authentication method. First, should you need to change your passphrase at any time, you may do so by selecting 'Change', and following the steps. These steps will mirror the process for reseting your passphrase, discussed [here](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Getting-Started#forgot).
+
+Additionally, two-step verification can be configured in this section. When enabled, you will be required to enter a secret code, generated at the time of login, in order to finish authenticating. This feature, along with a strong passphrase, provides the highest level of protection against malicious use of your account. It is highly recommended that two-step verification be enabled and used with your account.
 
 <a href="images/lg/rh edit profile 2.png">[[images/thumbnails/rh edit profile 2_tn.jpg]]
 _(Click for larger view)_ </a>
+
+### Email Notifications
+
+In the cases where you are not actively using RangeHealthPro, email notifications provide a mechanism for being informed of other users activity. There are a number of email notifications that you can enable independently. When enabled, these emails contain the minimum amount of information to let you know an event has occurred or action has been taken. Notifications will be delivered to the email registered on the account. These emails do NOT contain private information.
 
 <a href="images/lg/rh edit profile 3.png">[[images/thumbnails/rh edit profile 3_tn.jpg]]
 _(Click for larger view)_ </a>
