@@ -1,10 +1,20 @@
 ## Access patient records
 
+## Search
+
+[rh toolbar search]
+
+[rh toolbar search results]
+
 ### Adding notes
 
 [rh record demographics]
 
 [rh new message w patient ]
+
+[rh request collaboration name search]
+
+[rh request collaboration]
 
 
 
