@@ -30,7 +30,12 @@ _(Click for larger view)_ </a>
 
 ## Request membership
 
-The next step in configuring your account is gaining membership to the appropriate health organization. At this point, your system administrator should have already registered your organization with RangeHealthPro. Select 'Organizations' from the left-hand navigation menu to begin. You will be presented with a list of all registered organizations in the area. Find your desired organization and click 'View'.
+The next step in configuring your account is gaining membership to the appropriate health organization. At this point, your system administrator should have already registered your organization with RangeHealthPro. Select 'Organizations' from the left-hand navigation menu to begin. You will be presented with a list of all registered organizations in the area.
+
+<a href="images/lg/rh orgs not connected.png">[[images/thumbnails/rh orgs not connected_tn.jpg]]
+_(Click for larger view)_ </a>
+
+Find your desired organization and click 'View'. Assuming you have not already been granted membership, this organization will be marked private for your user account. 
 
 <a href="images/lg/rh orgs not connected.png">[[images/thumbnails/rh orgs not connected_tn.jpg]]
 _(Click for larger view)_ </a>
