@@ -19,6 +19,8 @@ _(Click for larger view)_ </a>
 
 [rh orgs connected]
 
+[rh org private]
+
 ## Access a patient record
 
 request from who?
@@ -31,3 +33,10 @@ request from who?
 
 [rh message reply]
 
+[rh toolbar request menu]
+
+[rh record no permissions]
+
+Send a message requesting increased permissions to view notes.
+
+[rh record w notes]
