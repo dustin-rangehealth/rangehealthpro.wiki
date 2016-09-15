@@ -37,13 +37,13 @@ _(Click for larger view)_ </a>
 
 Find your desired organization and click 'View'. Assuming you have not already been granted membership, this organization will be marked private for your user account. 
 
+<a href="images/lg/rh org private.png">[[images/thumbnails/rh org private_tn.jpg]]
+_(Click for larger view)_ </a>
+
 <a href="images/lg/rh orgs not connected.png">[[images/thumbnails/rh orgs not connected_tn.jpg]]
 _(Click for larger view)_ </a>
 
 <a href="images/lg/rh orgs connected.png">[[images/thumbnails/rh orgs connected_tn.jpg]]
-_(Click for larger view)_ </a>
-
-<a href="images/lg/rh org private.png">[[images/thumbnails/rh org private_tn.jpg]]
 _(Click for larger view)_ </a>
 
 <a href="images/lg/rh org member action menu.png">[[images/thumbnails/rh org member action menu_tn.jpg]]
