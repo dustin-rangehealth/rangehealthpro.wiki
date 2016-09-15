@@ -2,6 +2,8 @@
 
 ### Adding notes
 
+[rh add note]
+
 ### Prescription timeline
 
 ### Lab table
