@@ -39,6 +39,8 @@ If successful, you will be presented with a message displaying the registered em
 <a href="images/lg/rh registration successful.png">[[images/thumbnails/rh registration successful_tn.jpg]]
 _(Click for larger view)_ </a>
 
+### Email confirmation
+
 You will receive an email to confirm you have access to the account. NOTE: if you receive this email, and you DID NOT initiate the sign up process, DO NOT confirm the email address. Report the incident to support@rangehealth.com
 
 <a href="images/lg/rh confirm email.png">[[images/thumbnails/rh confirm email_tn.jpg]]
