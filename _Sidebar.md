@@ -3,4 +3,3 @@
 * [Account Configuration](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Account-Configuration)
 * [Collaboration](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Collaboration)
 * [EMR Integration](https://github.com/dustin-rangehealth/rangehealthpro/wiki/EMR-Integration)
-* [Home](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Home)
