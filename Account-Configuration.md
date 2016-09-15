@@ -40,11 +40,12 @@ Find your desired organization and click 'View'. Assuming you have not already b
 <a href="images/lg/rh org private.png">[[images/thumbnails/rh org private_tn.jpg]]
 _(Click for larger view)_ </a>
 
-<a href="images/lg/rh orgs not connected.png">[[images/thumbnails/rh orgs not connected_tn.jpg]]
-_(Click for larger view)_ </a>
+If the organizational administrator accepts your request, the list of organizations will be updated to reflect your new membership status. Click 'View' on the organization to see a list of the other members.
 
 <a href="images/lg/rh orgs connected.png">[[images/thumbnails/rh orgs connected_tn.jpg]]
 _(Click for larger view)_ </a>
+
+This list displays all users that are now accessible via messaging and available for collaboration requests.
 
 <a href="images/lg/rh org member action menu.png">[[images/thumbnails/rh org member action menu_tn.jpg]]
 _(Click for larger view)_ </a>
