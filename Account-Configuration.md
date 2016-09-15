@@ -7,7 +7,7 @@ _(Click for larger view)_ </a>
 
 ### Profile Image
 
-To customize your profile image, click the image next to 
+To begin customizing your profile image, click the placeholder image. You will be presented with a dialog asking you to select a picture from your desktop. Pick something that is helpful in uniquely identifying you at a glance.
 
 <a href="images/lg/rh edit profile.png">[[images/thumbnails/rh edit profile _tn.jpg]]
 _(Click for larger view)_ </a>
