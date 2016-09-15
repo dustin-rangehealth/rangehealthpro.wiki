@@ -12,6 +12,8 @@ To begin customizing your profile image, click the placeholder image. You will b
 <a href="images/lg/rh edit profile.png">[[images/thumbnails/rh edit profile _tn.jpg]]
 _(Click for larger view)_ </a>
 
+### Two-step Verification
+
 <a href="images/lg/rh edit profile 2.png">[[images/thumbnails/rh edit profile 2_tn.jpg]]
 _(Click for larger view)_ </a>
 
