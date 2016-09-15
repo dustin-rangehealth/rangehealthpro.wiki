@@ -16,17 +16,17 @@
 
 [rh request collaboration]
 
-
-
 [rh record filter menu]
-
-
 
 [rh add note]
 
-### Prescription timeline
+[rh record note]
 
-### Lab table
+[rh note author details]
+
+ - Prescription timeline
+
+ - Lab table
 
 ## Sending messages
 
