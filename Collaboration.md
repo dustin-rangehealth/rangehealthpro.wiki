@@ -2,6 +2,16 @@
 
 ### Adding notes
 
+[rh record demographics]
+
+[rh new message w patient ]
+
+
+
+[rh record filter menu]
+
+
+
 [rh add note]
 
 ### Prescription timeline
