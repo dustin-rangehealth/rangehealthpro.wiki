@@ -14,6 +14,8 @@ _(Click for larger view)_ </a>
 
 ### Two-step Verification
 
+This section provides options for changing your authentication method. First, should you need to change your passphrase at any time, you may do so by selecting 
+
 <a href="images/lg/rh edit profile 2.png">[[images/thumbnails/rh edit profile 2_tn.jpg]]
 _(Click for larger view)_ </a>
 
