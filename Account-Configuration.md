@@ -21,6 +21,8 @@ _(Click for larger view)_ </a>
 
 [rh org private]
 
+[rh org member action menu]
+
 ## Access a patient record
 
 request from who?
