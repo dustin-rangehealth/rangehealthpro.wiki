@@ -93,7 +93,7 @@ _(Click for larger view)_ </a>
 <a name="first" />
 ## First Login
 
-After your first successful login to the application, you will be presented with a blank dashboard displaying summaries of the key functions of the application including messaging and medical record updates. The next section will help get you up and running by customizing your profile, sending your first message and collaborating with a patient's medical record.
+After your first successful login to the application, you will be presented with a blank dashboard displaying summaries of the key functions of the application including messaging and medical record updates. The next section will help get you up-and-running by customizing your profile, sending your first message and collaborating with a patient's medical record.
 
 <a href="images/lg/rh first login.png">[[images/thumbnails/rh first login_tn.jpg]]
 _(Click for larger view)_ </a>
