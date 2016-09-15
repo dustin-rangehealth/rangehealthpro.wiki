@@ -1,5 +1,7 @@
 ## Edit profile
 
+Customizing your profile will personalize your experience, and help your colleagues to find and recognize you within the application. To get started, select the profile menu from the toolbar at the top right of the screen, and select 'Edit Profile'.
+
 <a href="images/lg/rh profile menu 2.png">[[images/thumbnails/rh profile menu 2_tn.jpg]]
 _(Click for larger view)_ </a>
 
