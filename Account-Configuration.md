@@ -1,8 +1,9 @@
 ## Edit profile
 
-[rh profile menu 2]
+<a href="images/lg/rh profile menu 2.png">[[images/thumbnails/rh profile menu 2_tn.jpg]]
+_(Click for larger view)_ </a>
 
-<a href="images/lg/rh edit profile.png">[[images/thumbnails/rh edit profile _tn.jpg]]
+<a href="images/lg/rh edit profile.png">[[images/thumbnails/rh edit profile_tn.jpg]]
 _(Click for larger view)_ </a>
 
 <a href="images/lg/rh edit profile 2.png">[[images/thumbnails/rh edit profile 2_tn.jpg]]
