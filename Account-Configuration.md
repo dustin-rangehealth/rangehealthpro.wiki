@@ -5,6 +5,10 @@ Customizing your profile will personalize your experience, and help your colleag
 <a href="images/lg/rh profile menu 2.png">[[images/thumbnails/rh profile menu 2_tn.jpg]]
 _(Click for larger view)_ </a>
 
+### Profile Image
+
+To customize your profile image, click the image next to 
+
 <a href="images/lg/rh edit profile.png">[[images/thumbnails/rh edit profile _tn.jpg]]
 _(Click for larger view)_ </a>
 
