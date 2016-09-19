@@ -69,7 +69,7 @@ To send a message, click 'Messages' from the Navigation menu, then 'Compose'. Cl
 <a href="images/lg/rh new message request patient access 2.png">[[images/thumbnails/rh new message request patient access 2_tn.jpg]]
 _(Click for larger view)_ </a>
 
-
+Once sent, you can view it and any other sent messages by clicking 'Messages' from the Navigation menu, then 'Inbox' and selecting 'Sent'.
 
 <a href="images/lg/rh sent messages.png">[[images/thumbnails/rh sent messages_tn.jpg]]
 _(Click for larger view)_ </a>
