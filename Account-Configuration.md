@@ -77,7 +77,7 @@ _(Click for larger view)_ </a>
 
 ### Receiving a Collaboration Request
 
-When your organizational administrator receives your message, they will decide whether to grant you access to the requested patient record. Should they decide to grant access, they will issue a collaboration request. You will receive a notification in your toolbar (and an email, if configured [as described above](#email).
+When your organizational administrator receives your message, they will decide whether to grant you access to the requested patient record. Should they decide to grant access, they will issue a collaboration request. You will receive a notification in your toolbar (and an email, if configured [as described above](#email)).
 
 <a href="images/lg/rh toolbar request menu.png">[[images/thumbnails/rh toolbar request menu_tn.jpg]]
 _(Click for larger view)_ </a>
