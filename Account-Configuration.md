@@ -82,10 +82,12 @@ When your organizational administrator receives your message, they will decide w
 <a href="images/lg/rh toolbar request menu.png">[[images/thumbnails/rh toolbar request menu_tn.jpg]]
 _(Click for larger view)_ </a>
 
-Click on the Bell icon to view the notification, then click on the notification to view the list of requests.
+Click on the Bell icon to view the notification, then click on the notification to view the list of requests. From there, click on a specific request, review the details and decide whether to accept or reject the request. Additionally, you can accept/reject requests in bulk by clicking the checkboxes in the list and selecting the 'Check' (Accept) or 'X' (Reject) button.
 
 <a href="images/lg/rh request list.png">[[images/thumbnails/rh request list_tn.jpg]]
 _(Click for larger view)_ </a>
+
+
 
 <a href="images/lg/rh message reply.png">[[images/thumbnails/rh message reply_tn.jpg]]
 _(Click for larger view)_ </a>
