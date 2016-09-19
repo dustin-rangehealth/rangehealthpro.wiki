@@ -52,7 +52,11 @@ _(Click for larger view)_ </a>
 
 ## Access a patient record
 
-Now that you are a member of an organization, it is time to request access to your first patient record. At this point, your system or organizational administrator should have already reached out to you. If this is not the case, contact your manager to identify your administrator before continuing on. Once identified, send a message to your administrator requesting access to the patient record.
+Now that you are a member of an organization, it is time to request access to your first patient record. At this point, your system or organizational administrator should have already reached out to you. If this is not the case, contact your manager to identify your administrator before continuing on. Once identified, you will need to send your first message to request access to the desired patient record.
+
+### Sending a message
+
+To send a message, click 'Messages' from the Navigation menu, then 'Compose'. Click in the 'To:' field, and begin typing the name of your administrator. If the administrator is found, their full name will appear in a dropdown menu; select the administrator's name to target the message. Leave the 'RE:' field empty and enter an appropriate subject. Then, provide a reason for the request in the body of the message and click 'Send'.
 
 <a href="images/lg/rh new message request patient access 2.png">[[images/thumbnails/rh new message request patient access 2_tn.jpg]]
 _(Click for larger view)_ </a>
