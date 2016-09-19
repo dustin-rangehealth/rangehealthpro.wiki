@@ -1,6 +1,8 @@
 ## Contents
 1. <a href="#profile">Edit profile</a>
  1. <a href="#profile">What up</a>
+  1. <a href="#profile">What up</a>
+  1. <a href="#profile">What up</a>
  1. <a href="#profile">What up</a>
 1. <a href="#login">Logging In</a>
 1. <a href="#forgot">Resetting Your Password</a>
