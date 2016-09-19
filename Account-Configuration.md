@@ -52,10 +52,12 @@ _(Click for larger view)_ </a>
 
 ## Access a patient record
 
-Now that you are a member of an organization, it is time to request access to your first patient record. At this point, your system or organizational administrator has already reached out to you. If this is not the case, contact your manager to identify your administrator before continuing on.
+Now that you are a member of an organization, it is time to request access to your first patient record. At this point, your system or organizational administrator should have already reached out to you. If this is not the case, contact your manager to identify your administrator before continuing on. Once identified, send a message to your administrator requesting access to the patient record.
 
 <a href="images/lg/rh new message request patient access 2.png">[[images/thumbnails/rh new message request patient access 2_tn.jpg]]
 _(Click for larger view)_ </a>
+
+
 
 <a href="images/lg/rh sent messages.png">[[images/thumbnails/rh sent messages_tn.jpg]]
 _(Click for larger view)_ </a>
