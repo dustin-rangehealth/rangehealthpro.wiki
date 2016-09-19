@@ -27,6 +27,7 @@ Additionally, two-step verification can be configured in this section. When enab
 <a href="images/lg/rh edit profile 2.png">[[images/thumbnails/rh edit profile 2_tn.jpg]]
 _(Click for larger view)_ </a>
 
+<a name='#email'>
 ### Email Notifications
 
 In the cases where you are not actively using RangeHealthPro, email notifications provide a mechanism for being informed of other users activity. There are a number of email notifications that you can enable independently. When enabled, these emails contain the minimum amount of information to let you know an event has occurred or action has been taken. Notifications will be delivered to the email registered on the account. These emails do NOT contain private information.
@@ -76,15 +77,16 @@ _(Click for larger view)_ </a>
 
 ### Receiving a Collaboration Request
 
-When your organizational administrator receives your message, they will decide whether to grant you access to the requested patient record. Should they decide to grant access, they will issue a collaboration request.
+When your organizational administrator receives your message, they will decide whether to grant you access to the requested patient record. Should they decide to grant access, they will issue a collaboration request. You will receive a notification in your toolbar (and an email, if configured [as described above](#email).
+
+<a href="images/lg/rh toolbar request menu.png">[[images/thumbnails/rh toolbar request menu_tn.jpg]]
+_(Click for larger view)_ </a>
+
 
 <a href="images/lg/rh request list.png">[[images/thumbnails/rh request list_tn.jpg]]
 _(Click for larger view)_ </a>
 
 <a href="images/lg/rh message reply.png">[[images/thumbnails/rh message reply_tn.jpg]]
-_(Click for larger view)_ </a>
-
-<a href="images/lg/rh toolbar request menu.png">[[images/thumbnails/rh toolbar request menu_tn.jpg]]
 _(Click for larger view)_ </a>
 
 <a href="images/lg/rh record no permissions.png">[[images/thumbnails/rh record no permissions_tn.jpg]]
