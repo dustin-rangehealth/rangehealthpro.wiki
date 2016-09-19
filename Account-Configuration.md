@@ -1,3 +1,10 @@
+## Contents
+1. <a href="#create">Creating An Account</a>
+1. <a href="#login">Logging In</a>
+1. <a href="#forgot">Resetting Your Password</a>
+1. <a href="#first">First Login</a>
+
+
 ## Edit profile
 
 Customizing your profile will personalize your experience, and help your colleagues to find and recognize you within the application. To get started, select the profile menu from the toolbar at the top right of the screen, and select 'Edit Profile'.
