@@ -87,12 +87,15 @@ Click on the Bell icon to view the notification, then click on the notification 
 <a href="images/lg/rh request list.png">[[images/thumbnails/rh request list_tn.jpg]]
 _(Click for larger view)_ </a>
 
+### Viewing a Record
+
+Once you have accepted a collaboration request for a patient, you can view that patient's record in one of two ways. 
+
+<a href="images/lg/rh record no permissions.png">[[images/thumbnails/rh record no permissions_tn.jpg]]
+_(Click for larger view)_ </a>
 
 
 <a href="images/lg/rh message reply.png">[[images/thumbnails/rh message reply_tn.jpg]]
-_(Click for larger view)_ </a>
-
-<a href="images/lg/rh record no permissions.png">[[images/thumbnails/rh record no permissions_tn.jpg]]
 _(Click for larger view)_ </a>
 
 Send a message requesting increased permissions to view notes.
