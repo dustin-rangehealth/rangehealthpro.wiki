@@ -74,6 +74,10 @@ Once sent, you can view it and any other sent messages by clicking 'Messages' fr
 <a href="images/lg/rh sent messages.png">[[images/thumbnails/rh sent messages_tn.jpg]]
 _(Click for larger view)_ </a>
 
+### Receiving a Collaboration Request
+
+When your organizational administrator receives your message, they will decide whether to grant you access to the requested patient record. Should they decide to grant access, they will issue a collaboration request.
+
 <a href="images/lg/rh request list.png">[[images/thumbnails/rh request list_tn.jpg]]
 _(Click for larger view)_ </a>
 
