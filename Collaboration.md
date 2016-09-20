@@ -50,13 +50,17 @@ Or, click 'Refer' to initiate a collaboration request. In either case, you will 
 
 #### Requesting Collaboration
 
-Use the 'Request Collaboration' dialog to bring a colleague into the care team and provide patient record access.
+Use the 'Request Collaboration' dialog to bring a colleague into the care team and provide patient record access. In the 'To:' field, type the first three characters of the targeted colleague's name. A popup menu will appear, containing the list of users with names matching the text. Select one of the users to confirm the target of the referral.
 
 <a href="images/lg/rh request collaboration name search.png">[[images/thumbnails/rh request collaboration name search_tn.jpg]]
 _(Click for larger view)_ </a>
 
+Last, enter the body of the referral, containing a description of the reason for providing access to the specified patient's record.
+
 <a href="images/lg/rh request collaboration.png">[[images/thumbnails/rh request collaboration_tn.jpg]]
 _(Click for larger view)_ </a>
+
+Click 'Send' to deliver the referral to your colleague. They will be presented with the option to accept the referral, at which point they will be able to access the patient record as needed.
 
 ### Notes
 
@@ -84,23 +88,13 @@ The 'Filter Notes' dropdown provides a selection of options to limit the types o
 <a href="images/lg/rh record filter menu.png">[[images/thumbnails/rh record filter menu_tn.jpg]]
 _(Click for larger view)_ </a>
 
+### Profile
 
-----------------------
-
- - Prescription timeline
-
- - Lab table
-
-## Sending messages
-
-## Sending/receiving collaboration requests
-
-## Requesting additional permissions
-
-
-## Joining additional organizations
-
+The Profile section (bottom-left on Desktop, directly beneath the demographics) provides a detailed summary of the patient, across a number of data types. In this section you will see summaries of Messages, Prescriptions, Allergies, etc, as well as links to the Prescription timeline and Lab table.
 
 ## Session expiration
 
-[rh expired session]
+While working with a patient record, if you have a period of inactivity (where you are viewing medical data, but not performing any actions), your session will expire and you will automatically be logged out. This automatic log out is designed to prevent stale browser tabs from being used by unauthenticated users; it does not replace manual log outs. Users should log out after they finish using the application, to prevent unauthenticated users from viewing data as well. Session expiry occurs after five (5) minutes of inactivity.
+
+<a href="images/lg/rh expired session.png">[[images/thumbnails/rh expired session_tn.jpg]]
+_(Click for larger view)_ </a>
