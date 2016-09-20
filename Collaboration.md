@@ -1,16 +1,14 @@
 ## Contents
-1. <a href="#access">Accessing Patient Records</a>
+1. <a href="#access">Find a Patient Record</a>
 1. <a href="#work">Working with a Record</a>
 1. <a href="#session">Session Expiration</a>
 
 <a name="access" />
-## Accessing Patient Records
+## Finding a Patient Record
 
 A patient's medical record can be easily accessed in one of two ways:
 * search the patient's name
 * browse through all connected patients
-
-### Finding a Record
 
 If you know the patient's name, you can use the search bar in the top-left of the toolbar. Enter a minimum of 3 characters of the patient's name to see a full list of patients and users that match. To further filter the list, enter additional characters in the name. If you see the desired patient in the popup menu, select them from the list to view their record.
 
