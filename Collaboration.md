@@ -4,12 +4,7 @@ A patient's medical record can be easily accessed in one of two ways:
 * search the patient's name
 * browse through all connected patients
 
-If you know the patient's name, you can use the search bar in the top-left of the toolbar. Enter a minimum of 3 characters of the patient's name to see a full list of patients and users that match.
-
-<a href="images/lg/rh toolbar search.png">[[images/thumbnails/rh toolbar search_tn.jpg]]
-_(Click for larger view)_ </a>
-
-To further filter the list, enter additional characters in the name. If you see the desired patient in the popup menu, select them from the list to view their record.
+If you know the patient's name, you can use the search bar in the top-left of the toolbar. Enter a minimum of 3 characters of the patient's name to see a full list of patients and users that match. To further filter the list, enter additional characters in the name. If you see the desired patient in the popup menu, select them from the list to view their record.
 
 <a href="images/lg/rh toolbar search results.png">[[images/thumbnails/rh toolbar search results_tn.jpg]]
 _(Click for larger view)_ </a>
