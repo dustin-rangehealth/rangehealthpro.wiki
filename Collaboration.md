@@ -1,3 +1,9 @@
+## Contents
+1. <a href="#access">Accessing Patient Records</a>
+1. <a href="#work">Working with a Record</a>
+1. <a href="#session">Session Expiration</a>
+
+<a name="access" />
 ## Accessing Patient Records
 
 A patient's medical record can be easily accessed in one of two ways:
@@ -17,7 +23,8 @@ If the search bar does not reveal the desired patient record, you can browse all
 
 > If you do not see the patient in the list, then your account is not currently connected to that patient and you will need to request access from a care team member by sending them a message.
 
-## Working with the Record
+<a name="work" />
+## Working with a Record
 
 You should now be viewing the desired patient record. There are three distinct sections to the patient record: demographics, profile, and chronological notes. If you do not have full permissions to view the medical record notes, you will be presented with the following message. 
 
@@ -92,7 +99,8 @@ _(Click for larger view)_ </a>
 
 The Profile section (bottom-left on Desktop, directly beneath the demographics) provides a detailed summary of the patient, across a number of data types. In this section you will see summaries of Messages, Prescriptions, Allergies, etc, as well as links to the Prescription timeline and Lab table.
 
-## Session expiration
+<a name="session" />
+## Session Expiration
 
 While working with a patient record, if you have a period of inactivity (where you are viewing medical data, but not performing any actions), your session will expire and you will automatically be logged out. This automatic log out is designed to prevent stale browser tabs from being used by unauthenticated users; it does not replace manual log outs. Users should log out after they finish using the application, to prevent unauthenticated users from viewing data as well. Session expiry occurs after five (5) minutes of inactivity.
 
