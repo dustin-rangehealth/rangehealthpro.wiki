@@ -12,5 +12,5 @@ Received messages are displayed in the EMR Messaging Inbox in a similar fashion 
 <a href="images/lg/pss inbox.png">[[images/thumbnails/pss inbox_tn.jpg]]
 _(Click for larger view)_ </a>
 
-Messages of this type can be replied to by clicking the 'Reply' button and entering 
+Messages of this type can be replied to by clicking the 'Reply' button and entering the desired text for the body of the reply message.
 
