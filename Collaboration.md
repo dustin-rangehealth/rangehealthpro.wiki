@@ -36,14 +36,26 @@ _(Click for larger view)_ </a>
 
 ### Demographics
 
-In the Demographics section (top-right on Desktop), you will find the patient's gender, birth date, street address, and phone number. This section also provides convenient access to messaging and referrals. Click the 'Discuss' button to compose a message about this patient. 
+In the Demographics section (top-right on Desktop), you will find the patient's gender, birth date, street address, and phone number. This section also provides convenient access to messaging and referrals. 
+
+<a href="images/lg/rh record demographics.png">[[images/thumbnails/rh record demographics_tn.jpg]]
+_(Click for larger view)_ </a>
+
+Click the 'Discuss' button to compose a message about this patient. 
 
 <a href="images/lg/rh new message w patient .png">[[images/thumbnails/rh new message w patient _tn.jpg]]
 _(Click for larger view)_ </a>
 
-Or, click 'Refer' to initiate a collaboration request. In either case, you will be presented with a form allowing you to customize the target, subject and text of the action (see [Requesting Collaboration below](#request))
+Or, click 'Refer' to initiate a collaboration request. In either case, you will be presented with a form allowing you to customize the target, subject and text of the action.
 
-<a href="images/lg/rh record demographics.png">[[images/thumbnails/rh record demographics_tn.jpg]]
+#### Requesting Collaboration
+
+Use the 'Request Collaboration' dialog to bring a colleague into the care team and provide patient record access.
+
+<a href="images/lg/rh request collaboration name search.png">[[images/thumbnails/rh request collaboration name search_tn.jpg]]
+_(Click for larger view)_ </a>
+
+<a href="images/lg/rh request collaboration.png">[[images/thumbnails/rh request collaboration_tn.jpg]]
 _(Click for larger view)_ </a>
 
 ### Notes
@@ -53,31 +65,24 @@ All notes in the patient's medical record are displayed in chronological order (
 <a href="images/lg/rh record note.png">[[images/thumbnails/rh record note_tn.jpg]]
 _(Click for larger view)_ </a>
 
-Each note contains a header (displaying the type of note), the content, and the author. Clicking on the author will display the user's details and allow you to quickly compose a message.
+Each note contains a header (displaying the type of note), the content, and the author. Clicking on the author will display the user's details and allow you to connect with that user, or quickly compose a message.
 
 <a href="images/lg/rh note author details.png">[[images/thumbnails/rh note author details_tn.jpg]]
 _(Click for larger view)_ </a>
 
 #### Adding Notes
 
+Clicking the 'Add Note' button will present you with a dialog for text entry. NOTE: The resulting note will be displayed as part of the patient's record, but will not become part of the record in any connected applications.
+
 <a href="images/lg/rh add note.png">[[images/thumbnails/rh add note_tn.jpg]]
 _(Click for larger view)_ </a>
 
 #### Filtering Notes
 
+The 'Filter Notes' dropdown provides a selection of options to limit the types of notes currently being displayed. If you are looking for a specific type of note, these filters provide an easy way to reduce the number of notes you will need to look through. Click 'View All' to remove the filters.
+
 <a href="images/lg/rh record filter menu.png">[[images/thumbnails/rh record filter menu_tn.jpg]]
 _(Click for larger view)_ </a>
-
-#### Requesting Collaboration
-
-<a href="images/lg/rh request collaboration name search.png">[[images/thumbnails/rh request collaboration name search_tn.jpg]]
-_(Click for larger view)_ </a>
-
-<a href="images/lg/rh request collaboration.png">[[images/thumbnails/rh request collaboration_tn.jpg]]
-_(Click for larger view)_ </a>
-
-
-
 
 
 ----------------------
