@@ -1,10 +1,10 @@
 ## Contents
-1. <a href="#profile">Edit profile</a>
-1. <a href="#membership">Request membership</a>
-1. <a href="#record">Access a patient record</a>
+1. <a href="#profile">Editing your Profile</a>
+1. <a href="#membership">Requesting Membership</a>
+1. <a href="#record">Accessing a Patient Record</a>
 
 <a name="profile" />
-## Edit profile
+## Editing your Profile
 
 Customizing your profile will personalize your experience, and help your colleagues to find and recognize you within the application. To get started, select the profile menu from the toolbar at the top right of the screen, and select 'Edit Profile'.
 
@@ -36,7 +36,7 @@ In the cases where you are not actively using RangeHealthPro, email notification
 _(Click for larger view)_ </a>
 
 <a name="membership" />
-## Request membership
+## Requesting Membership
 
 The next step in configuring your account is gaining membership to the appropriate health organization. At this point, your system administrator should have already registered your organization with RangeHealthPro. Select 'Organizations' from the left-hand navigation menu to begin. You will be presented with a list of all registered organizations in the area.
 
@@ -59,7 +59,7 @@ This list displays all users that are now accessible via messaging and available
 _(Click for larger view)_ </a>
 
 <a name="record" />
-## Access a patient record
+## Accessing a Patient Record
 
 Now that you are a member of an organization, it is time to request access to your first patient record. At this point, your system or organizational administrator should have already reached out to you. If this is not the case, contact your manager to identify your administrator before continuing on. Once identified, you will need to send your first message to request access to the desired patient record.
 
