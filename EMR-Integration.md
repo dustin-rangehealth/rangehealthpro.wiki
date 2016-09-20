@@ -14,3 +14,4 @@ _(Click for larger view)_ </a>
 
 Messages of this type can be replied to by clicking the 'Reply' button and entering the desired text for the body of the reply message.
 
+### Sending a New Message
