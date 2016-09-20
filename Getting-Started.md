@@ -1,7 +1,3 @@
-<a href="images/lg/*.png">[[images/thumbnails/*_tn.jpg]]
-_(Click for larger view)_ </a>
-
-
 ## Contents
 1. <a href="#create">Creating An Account</a>
 1. <a href="#login">Logging In</a>
