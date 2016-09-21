@@ -4,25 +4,30 @@ As an administrator, you will have access to additional functionality allowing y
 
 New users have the ability to sign up with RangeHealthPro at their own discretion, but to access any significant functionality they will need to be granted membership to an organization. If you are responsible for administrative duties for an organization, first ensure that the organization has been created in the application. Click 'Organizations' from the Navigation menu, then browse through the list of organizations.
 
-[rh navigation bar]
+<a href="images/lg/rh navigation bar.png">[[images/thumbnails/rh navigation bar_tn.jpg]]
+_(Click for larger view)_ </a>
 
 If the organization does not exist, select 'Create a new organization' (top-right on Desktop).
 
-[rh create new org]
+<a href="images/lg/rh create new org.png">[[images/thumbnails/rh create new org_tn.jpg]]
+_(Click for larger view)_ </a>
 
 Enter the name of the organization, and add an image that identifies the organization. If you do not already have an appropriate image, we recommend grabbing a screenshot of the organizational logo from their website.
 
-[rh new org dialog]
+<a href="images/lg/rh new org dialog.png">[[images/thumbnails/rh new org dialog_tn.jpg]]
+_(Click for larger view)_ </a>
 
 ### Onboarding a New User
 
 With the organization created, newly registered users can request membership. When a request is made, a notification will appear in the toolbar.
 
-[rh admin toolbar]
+<a href="images/lg/rh admin toolbar.png">[[images/thumbnails/rh admin toolbar_tn.jpg]]
+_(Click for larger view)_ </a>
 
 Click the 'Bell' icon, then select the dropdown menu to display the list of pending requests. Then, click on an entry in the list to display the details of the membership request.
 
-[rh membership request]
+<a href="images/lg/rh membership request.png">[[images/thumbnails/rh membership request_tn.jpg]]
+_(Click for larger view)_ </a>
 
 In the details, you will see the author and time of the request, along with text describing the purpose of the request.
 
@@ -30,7 +35,8 @@ In the details, you will see the author and time of the request, along with text
 
 Click 'Reject' if you feel the request is invalid, 'Accept' to grant the request with minimal view permissions, or use the dropdown next to the 'Accept' button to allow membership and provide additional view permissions as described in the dropdown menu.
 
-[rh membership request details]
+<a href="images/lg/rh membership request details.png">[[images/thumbnails/rh membership request details_tn.jpg]]
+_(Click for larger view)_ </a>
 
 > In general, users should NOT require membership to more than one organizations.
 
@@ -38,44 +44,67 @@ Click 'Reject' if you feel the request is invalid, 'Accept' to grant the request
 
 Depending on your role in the organization, you may be responsible for granting access to specific patient records as well. In this case, you will want to connect directly with newly onboarded users. To do so, click 'Organizations' from the Navigation bar, select the organization, and click on the new user. In the user details dialog, click 'Connect'.
 
-[rh connect user]
+<a href="images/lg/rh connect user.png">[[images/thumbnails/rh connect user_tn.jpg]]
+_(Click for larger view)_ </a>
 
 Once connected, users can request access to a patient's record by sending you a message (as described here). These messages will appear in your messaging inbox.
 
-[rh message inbox 2]
+<a href="images/lg/rh message inbox 2.png">[[images/thumbnails/rh message inbox 2_tn.jpg]]
+_(Click for larger view)_ </a>
 
 Click on the message to read the full description. Should you require additional information, you can reply to the message here.
 
 > For additional security, you can use a secret code or passphrase in this setting as well.
 
-[rh message details]
+<a href="images/lg/rh message details.png">[[images/thumbnails/rh message details_tn.jpg]]
+_(Click for larger view)_ </a>
 
 Should you wish to grant the user access to the patient record, search out the patient record (as described here), then click 'Refer' and issue the Collaboration Request. If you are not currently connected to the patient, you may need to Web-enable the patient first.
 
-[rh request collaboration 2]
+<a href="images/lg/rh request collaboration 2.png">[[images/thumbnails/rh request collaboration 2_tn.jpg]]
+_(Click for larger view)_ </a>
 
 ### Web-enabling a Patient
 
-[rh advanced search progress]
+<a href="images/lg/rh advanced search progress.png">[[images/thumbnails/rh advanced search progress_tn.jpg]]
+_(Click for larger view)_ </a>
 
-[rh advanced search results]
+<a href="images/lg/rh advanced search results.png">[[images/thumbnails/rh advanced search results_tn.jpg]]
+_(Click for larger view)_ </a>
 
-[rh web enable]
+<a href="images/lg/rh web enable.png">[[images/thumbnails/rh web enable_tn.jpg]]
+_(Click for larger view)_ </a>
 
 ## Audit logs
 
-[rh org audit]
-[rh org audit date range]
-[rh org audit results]
-[rh org audit type search]
+<a href="images/lg/rh org audit.png">[[images/thumbnails/rh org audit_tn.jpg]]
+_(Click for larger view)_ </a>
+
+<a href="images/lg/rh org audit date range.png">[[images/thumbnails/rh org audit date range_tn.jpg]]
+_(Click for larger view)_ </a>
+
+<a href="images/lg/rh org audit results.png">[[images/thumbnails/rh org audit results_tn.jpg]]
+_(Click for larger view)_ </a>
+
+<a href="images/lg/rh org audit type search.png">[[images/thumbnails/rh org audit type search_tn.jpg]]
+_(Click for larger view)_ </a>
 
 ## Upgrading View Permissions
 
-[rh message reply details]
-[rh org member action edit]
-[rh org member edit dialog 2]
-[rh member edit 2]
-[rh member edit 3]
+<a href="images/lg/rh message reply details.png">[[images/thumbnails/rh message reply details_tn.jpg]]
+_(Click for larger view)_ </a>
+
+<a href="images/lg/rh org member action edit.png">[[images/thumbnails/rh org member action edit_tn.jpg]]
+_(Click for larger view)_ </a>
+
+<a href="images/lg/rh org member edit dialog 2.png">[[images/thumbnails/rh org member edit dialog 2_tn.jpg]]
+_(Click for larger view)_ </a>
+
+<a href="images/lg/rh member edit 2.png">[[images/thumbnails/rh member edit 2_tn.jpg]]
+_(Click for larger view)_ </a>
+
+<a href="images/lg/rh member edit 3.png">[[images/thumbnails/rh member edit 3_tn.jpg]]
+_(Click for larger view)_ </a>
 
 ## Partnerships
 
