@@ -15,11 +15,18 @@ _(Click for larger view)_ </a>
 
 ### Sending a New Message
 
-To send a new message to a colleague using RangeHealthPro, you must first confirm the email address they have used to register. Then, open the 'New Message Dialog' in the EMR and enter '@con' in the target field. This will autocomplete to 'any external 
+To send a new message to a colleague using RangeHealthPro, you must first confirm the email address they have used to register. Then, open the 'New Message Dialog' in the EMR, enter '@con' in the target field and press Tab. 
 
 <a href="images/lg/pss new message.png">[[images/thumbnails/pss new message_tn.jpg]]
 _(Click for larger view)_ </a>
 
+This will autocomplete to 'any contact (@external)', denoting the message as destined for a target outside of the EMR environment. Enter a subject then tab to the 'Contact:' field. Carefully, enter the email address for the targeted colleague.
+
+> If you enter the incorrect email address in the 'Contact:' field, the message will NOT be delivered to the correct user, and you will NOT be notified of the delivery failure.
+
+To avoid typing errors while entering email addresses, we recommend adding potential targets to your EMR's address book. When adding the address book entry, use a recognizable short name and display name, then click in the 'Email:' field and add the user's email address. Then, when composing a new message, enter the first few characters of address book entry in the 'Contact:' field and select from the auto-completed list.
+
+Once the 'To:', 'Subject:', and 'Contact:' fields are completed, enter the text of the message and click 'Send'.
+
 <a href="images/lg/pss new message 2.png">[[images/thumbnails/pss new message 2_tn.jpg]]
 _(Click for larger view)_ </a>
- 
