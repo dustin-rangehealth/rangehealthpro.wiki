@@ -24,21 +24,22 @@ With the organization created, newly registered users can request membership. Wh
 <a href="images/lg/rh admin toolbar.png">[[images/thumbnails/rh admin toolbar_tn.jpg]]
 _(Click for larger view)_ </a>
 
-Click the 'Bell' icon, then select the dropdown menu to display the list of pending requests. Then, click on an entry in the list to display the details of the membership request.
+Click the 'Bell' icon, then select the dropdown menu to display the list of pending requests. Click on an entry in the list to display the details of the membership request.
 
 <a href="images/lg/rh membership request.png">[[images/thumbnails/rh membership request_tn.jpg]]
 _(Click for larger view)_ </a>
 
-In the details, you will see the author and time of the request, along with text describing the purpose of the request.
+In the details, you will see the author and time of the request, along with text describing the purpose of the request. We highly recommend that the contents of the request contain a secret code or passphrase. The code/passphrase should then be exchanged via phone/SMS/email, etc. Using a code/passphrase and verifying it through a mechanism outside of RangeHealthPro will help to ensure the authenticity of the request.
 
-> We highly recommend that the contents of the request contain a secret code or passphrase. The code/passphrase should then additionally be exchanged via phone/SMS/email, etc. Using a code/passphrase and verifying it through a mechanism outside of RangeHealthPro will help to ensure the authenticity of the request.
-
-Click 'Reject' if you feel the request is invalid, 'Accept' to grant the request with minimal view permissions, or use the dropdown next to the 'Accept' button to allow membership and provide additional view permissions as described in the dropdown menu.
+When you receive a membership request, you can take one of the following three actions:
+* Click 'Reject' if you feel the request is invalid, 
+* Click 'Accept' to grant the request with minimal view permissions, or 
+* Use the dropdown next to the 'Accept' button to allow membership and provide additional view permissions as described in the dropdown menu.
 
 <a href="images/lg/rh membership request details.png">[[images/thumbnails/rh membership request details_tn.jpg]]
 _(Click for larger view)_ </a>
 
-> In general, users should NOT require membership to more than one organizations.
+> In general, users should NOT require membership to more than one organization.
 
 ### Handling Collaboration Requests
 
