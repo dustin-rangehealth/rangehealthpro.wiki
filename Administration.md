@@ -1,0 +1,92 @@
+As an administrator, you will have access to additional functionality allowing you to onboard and support users, as well as manage organizations. If you have registered a user account (following the instructions found here), and you feel you should have administrative privileges, contact support@rangehealth.com.
+
+## Organizational managment
+
+New users have the ability to sign up with RangeHealthPro at their own discretion, but to access any significant functionality they will need to be granted membership to an organization. If you are responsible for administrative duties for an organization, first ensure that the organization has been created in the application. Click 'Organizations' from the Navigation menu, then browse through the list of organizations.
+
+[rh navigation bar]
+
+If the organization does not exist, select 'Create a new organization' (top-right on Desktop).
+
+[rh create new org]
+
+Enter the name of the organization, and add an image that identifies the organization. If you do not already have an appropriate image, we recommend grabbing a screenshot of the organizational logo from their website.
+
+[rh new org dialog]
+
+### Onboarding a New User
+
+With the organization created, newly registered users can request membership. When a request is made, a notification will appear in the toolbar.
+
+[rh admin toolbar]
+
+Click the 'Bell' icon, then select the dropdown menu to display the list of pending requests. Then, click on an entry in the list to display the details of the membership request.
+
+[rh membership request]
+
+In the details, you will see the author and time of the request, along with text describing the purpose of the request.
+
+> We highly recommend that the contents of the request contain a secret code or passphrase. The code/passphrase should then additionally be exchanged via phone/SMS/email, etc. Using a code/passphrase and verifying it through a mechanism outside of RangeHealthPro will help to ensure the authenticity of the request.
+
+Click 'Reject' if you feel the request is invalid, 'Accept' to grant the request with minimal view permissions, or use the dropdown next to the 'Accept' button to allow membership and provide additional view permissions as described in the dropdown menu.
+
+[rh membership request details]
+
+> In general, users should NOT require membership to more than one organizations.
+
+### Handling Collaboration Requests
+
+Depending on your role in the organization, you may be responsible for granting access to specific patient records as well. In this case, you will want to connect directly with newly onboarded users. To do so, click 'Organizations' from the Navigation bar, select the organization, and click on the new user. In the user details dialog, click 'Connect'.
+
+[rh connect user]
+
+Once connected, users can request access to a patient's record by sending you a message (as described here). These messages will appear in your messaging inbox.
+
+[rh message inbox 2]
+
+Click on the message to read the full description. Should you require additional information, you can reply to the message here.
+
+> For additional security, you can use a secret code or passphrase in this setting as well.
+
+[rh message details]
+
+Should you wish to grant the user access to the patient record, search out the patient record (as described here), then click 'Refer' and issue the Collaboration Request. If you are not currently connected to the patient, you may need to Web-enable the patient first.
+
+[rh request collaboration 2]
+
+### Web-enabling a Patient
+
+[rh advanced search progress]
+
+[rh advanced search results]
+
+[rh web enable]
+
+## Audit logs
+
+[rh org audit]
+[rh org audit date range]
+[rh org audit results]
+[rh org audit type search]
+
+## Upgrading View Permissions
+
+[rh message reply details]
+[rh org member action edit]
+[rh org member edit dialog 2]
+[rh member edit 2]
+[rh member edit 3]
+
+## Partnerships
+
+## Support
+
+## Signing up an EMR User
+
+When an EMR user registers in RangeHealthPro, it is critical that the two user account are associated with each other. Contact support@rangehealth.com and provide the user's full name, email address and EMR initials.
+
+## Testing an EMR Upgrade
+
+- Send a message through RangeHealthPro to an EMR user
+- Search a patient's name in the Advanced Search section
+- Add a note to a patient's medical record, and confirm it is viewable in RangeHealthPro
