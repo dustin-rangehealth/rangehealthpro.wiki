@@ -19,7 +19,7 @@ _(Click for larger view)_ </a>
 
 ### Onboarding a New User
 
-With the organization created, newly registered users can request membership. When a request is made, a notification will appear in the toolbar.
+With the organization created, newly registered users can request membership. When a request is made, a notification will appear in your toolbar.
 
 <a href="images/lg/rh admin toolbar.png">[[images/thumbnails/rh admin toolbar_tn.jpg]]
 _(Click for larger view)_ </a>
