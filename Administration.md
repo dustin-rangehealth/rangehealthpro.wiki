@@ -17,7 +17,7 @@ Enter the name of the organization, and add an image that identifies the organiz
 <a href="images/lg/rh new org dialog.png">[[images/thumbnails/rh new org dialog_tn.jpg]]
 _(Click for larger view)_ </a>
 
-### Onboarding a New User
+## Onboarding a New User
 
 With the organization created, newly registered users can request membership. When a request is made, a notification will appear in your toolbar.
 
@@ -41,7 +41,7 @@ _(Click for larger view)_ </a>
 
 > In general, users should NOT require membership to more than one organization.
 
-### Handling Collaboration Requests
+## Handling Collaboration Requests
 
 Depending on your role in the organization, you may be responsible for granting access to specific patient records as well. In this case, you will want to connect directly with newly onboarded users. To do so, click 'Organizations' from the Navigation bar, select the organization, and click on the new user. In the user details dialog, click 'Connect'.
 
@@ -65,13 +65,23 @@ Should you wish to grant the user access to the patient record, search out the p
 <a href="images/lg/rh request collaboration 2.png">[[images/thumbnails/rh request collaboration 2_tn.jpg]]
 _(Click for larger view)_ </a>
 
-### Web-enabling a Patient
+## Web-Enabling a Patient
+
+When a RangeHealthPro user requires access to a patient's medical record, the patient must first be enabled for web access. Likely, the action of web-enabling a patient's record will be associated with a manual process that gains patient consent beforehand.
+
+If you are an EMR-connected user, you can search for any patients in the EMR using the search box at the top of your screen. Type the patient name and then hit ENTER, we will perform an advanced search in the EMR to locate matching patients. Any results that are displayed below the search box while you are typing are already web-enabled and thus available for immediate display. 
 
 <a href="images/lg/rh advanced search progress.png">[[images/thumbnails/rh advanced search progress_tn.jpg]]
 _(Click for larger view)_ </a>
 
+> Advanced searches use EMR connectivity to find patient records that have NOT been web-enabled. As a result, these searches can take upwards of 60 seconds or more to complete.
+
+The Advanced Search page will be displayed with any results from the EMR search. If you are permitted, clicking on the patient name will display a dialog through which you can web-enable the patient for online display.
+
 <a href="images/lg/rh advanced search results.png">[[images/thumbnails/rh advanced search results_tn.jpg]]
 _(Click for larger view)_ </a>
+
+> If you do not have an existing connection to the patient in the EMR (that is, you haven't made any entries on the record) then you will not have the option to web-enable the patient.)
 
 <a href="images/lg/rh web enable.png">[[images/thumbnails/rh web enable_tn.jpg]]
 _(Click for larger view)_ </a>
