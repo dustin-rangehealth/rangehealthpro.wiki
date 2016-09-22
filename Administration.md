@@ -93,7 +93,14 @@ Within the application, you can audit user activity to ensure the tools are bein
 <a href="images/lg/rh org audit.png">[[images/thumbnails/rh org audit_tn.jpg]]
 _(Click for larger view)_ </a>
 
-
+Choose from the following actions to audit:
+* **Logins**
+* **Logins**
+* **Logins**
+* **Logins**
+* **Logins**
+* **Logins**
+* **Logins**
 
 <a href="images/lg/rh org audit date range.png">[[images/thumbnails/rh org audit date range_tn.jpg]]
 _(Click for larger view)_ </a>
