@@ -95,20 +95,18 @@ _(Click for larger view)_ </a>
 
 Choose from the following actions to audit:
 * **Logins**
-* **Logins**
-* **Logins**
-* **Logins**
-* **Logins**
-* **Logins**
-* **Logins**
+* **Record Access**
+* **Notes**
+* **Messages**
+* **Referral**
+
+<a href="images/lg/rh org audit type search.png">[[images/thumbnails/rh org audit type search_tn.jpg]]
+_(Click for larger view)_ </a>
 
 <a href="images/lg/rh org audit date range.png">[[images/thumbnails/rh org audit date range_tn.jpg]]
 _(Click for larger view)_ </a>
 
 <a href="images/lg/rh org audit results.png">[[images/thumbnails/rh org audit results_tn.jpg]]
-_(Click for larger view)_ </a>
-
-<a href="images/lg/rh org audit type search.png">[[images/thumbnails/rh org audit type search_tn.jpg]]
 _(Click for larger view)_ </a>
 
 ## Upgrading View Permissions
