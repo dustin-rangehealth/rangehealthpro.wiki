@@ -88,10 +88,12 @@ _(Click for larger view)_ </a>
 
 ## Audit logs
 
-Within the application, you can audit user activity to ensure the tools are being used appropriately. Select 'Organizations' from the Navigation menu, then choose an organization from the list that you administrate. 
+Within the application, you can audit user activity to ensure the tools are being used appropriately. Select 'Organizations' from the Navigation menu, then choose an organization from the list that you administrate and click on the 'Audit' button (top-right on Desktop). You will be presented with a variety of options for generating an audit report.
 
 <a href="images/lg/rh org audit.png">[[images/thumbnails/rh org audit_tn.jpg]]
 _(Click for larger view)_ </a>
+
+
 
 <a href="images/lg/rh org audit date range.png">[[images/thumbnails/rh org audit date range_tn.jpg]]
 _(Click for larger view)_ </a>
