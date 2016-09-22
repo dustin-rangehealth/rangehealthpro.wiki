@@ -2,5 +2,5 @@
 * [Getting Started](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Getting-Started)
 * [Account Configuration](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Account-Configuration)
 * [Collaboration](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Collaboration)
-* [EMR Integration (Coming soon)](https://github.com/dustin-rangehealth/rangehealthpro/wiki/EMR-Integration)
-* [Administration (Coming soon)](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Administration)
+* [EMR Integration](https://github.com/dustin-rangehealth/rangehealthpro/wiki/EMR-Integration)
+* [Administration](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Administration)
