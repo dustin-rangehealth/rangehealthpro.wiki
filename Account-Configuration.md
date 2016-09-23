@@ -32,7 +32,7 @@ Additionally, two-step verification can be configured in this section. When enab
 
 <a href="images/lg/rh edit profile 2.png">[[images/thumbnails/rh edit profile 2_tn.jpg]]
 _(Click for larger view)_ </a>
-> A user with two-step verification disabled.
+> A user's security settings, with two-step verification disabled.
 
 ***
 
@@ -43,7 +43,7 @@ In the cases where you are not actively using RangeHealthPro, email notification
 
 <a href="images/lg/rh edit profile 3.png">[[images/thumbnails/rh edit profile 3_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user's email settings, with all notifications disabled.
 
 ***
 
