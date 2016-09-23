@@ -86,7 +86,7 @@ Once connected, users can request access to a patient's record by sending you a 
 
 <a href="images/lg/rh message inbox 2.png">[[images/thumbnails/rh message inbox 2_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user's messaging inbox.
 
 ***
 
@@ -96,7 +96,7 @@ Click on the message to read the full description. Should you require additional
 
 <a href="images/lg/rh message details.png">[[images/thumbnails/rh message details_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A message from Nelson Q Pearson, requesting access to a patient by name.
 
 ***
 
@@ -104,7 +104,7 @@ Should you wish to grant the user access to the patient record, search out the p
 
 <a href="images/lg/rh request collaboration 2.png">[[images/thumbnails/rh request collaboration 2_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user composing a collaboration request to Nelson Q Pearson, for a patient named 'Centre Stayner Medical'.
 
 ***
 
@@ -119,7 +119,7 @@ If you are an EMR-connected user, you can search for any patients in the EMR usi
 
 <a href="images/lg/rh advanced search progress.png">[[images/thumbnails/rh advanced search progress_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> An advanced search, fetching patient records matching 'surname' from a connected EMR.
 
 ***
 
@@ -129,7 +129,7 @@ The Advanced Search page will be displayed with any results from the EMR search.
 
 <a href="images/lg/rh advanced search results.png">[[images/thumbnails/rh advanced search results_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> Search results (fetched from the EMR) for the text 'tester'. All results are patient records that have not been previously web-enabled. 
 
 ***
 
@@ -137,8 +137,7 @@ _(Click for larger view)_ </a>
 
 <a href="images/lg/rh web enable.png">[[images/thumbnails/rh web enable_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
-
+> An EMR user web-enabling the patient record for 'Tester SGBCHC'. Flipping the switch to 'Yes' confirms the action and starts the process of making the patient record available in RangeHealthPro. This action can take more than 5 minutes to complete.
 ***
 
 <a name='auditing'/>
