@@ -54,7 +54,7 @@ The next step in configuring your account is gaining membership to the appropria
 
 <a href="images/lg/rh orgs not connected.png">[[images/thumbnails/rh orgs not connected_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> The user is currently not a member of any organizations.
 
 ***
 
@@ -62,7 +62,7 @@ Find your desired organization and click 'View'. Assuming you have not already b
 
 <a href="images/lg/rh org private.png">[[images/thumbnails/rh org private_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> The user is not a member of this organization. Clicking the button will request access from the organization's administrator.
 
 ***
 
@@ -70,7 +70,7 @@ If the organizational administrator accepts your request, the list of organizati
 
 <a href="images/lg/rh orgs connected.png">[[images/thumbnails/rh orgs connected_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> The user has been accepted to the 'Medisystem Pharmacy' organization.
 
 ***
 
@@ -78,7 +78,7 @@ This list displays all users that are now accessible via messaging and available
 
 <a href="images/lg/rh org member action menu.png">[[images/thumbnails/rh org member action menu_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> The user has displayed the members of the organization, and is looking at the actions they can take with the organization's administrator. Clicking 'Send message' or 'Request collaboration' will start the process of contacting the administrator user.
 
 ***
 
@@ -93,7 +93,7 @@ To send a message, click 'Messages' from the Navigation menu, then 'Compose'. Cl
 
 <a href="images/lg/rh new message request patient access 2.png">[[images/thumbnails/rh new message request patient access 2_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> The user is composing a message to their administrator, requesting access to a patient named 'Test Patient'.
 
 ***
 
