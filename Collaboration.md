@@ -31,16 +31,25 @@ You should now be viewing the desired patient record. There are three distinct s
 
 <a href="images/lg/rh record no permissions.png">[[images/thumbnails/rh record no permissions_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 > If you feel that you should have full access to the notes, you will need to send a message to your organizational administrator who will increase your view permissions.
 
 <a href="images/lg/rh message reply.png">[[images/thumbnails/rh message reply_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 With full view permissions, the notes section will be populated.
 
 <a href="images/lg/rh record w notes.png">[[images/thumbnails/rh record w notes_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 ### Demographics
 
@@ -48,11 +57,17 @@ In the Demographics section (top-right on Desktop), you will find the patient's 
 
 <a href="images/lg/rh record demographics.png">[[images/thumbnails/rh record demographics_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 Click the 'Discuss' button to compose a message about this patient. 
 
 <a href="images/lg/rh new message w patient .png">[[images/thumbnails/rh new message w patient _tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 Or, click 'Refer' to initiate a collaboration request. In either case, you will be presented with a form allowing you to customize the target, subject and text of the action.
 
@@ -62,11 +77,17 @@ Use the 'Request Collaboration' dialog to bring a colleague into the care team a
 
 <a href="images/lg/rh request collaboration name search.png">[[images/thumbnails/rh request collaboration name search_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 Last, enter the body of the referral, containing a description of the reason for providing access to the specified patient's record.
 
 <a href="images/lg/rh request collaboration.png">[[images/thumbnails/rh request collaboration_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 Click 'Send' to deliver the referral to your colleague. They will be presented with the option to accept the referral, at which point they will be able to access the patient record as needed.
 
@@ -76,11 +97,17 @@ All notes in the patient's medical record are displayed in chronological order (
 
 <a href="images/lg/rh record note.png">[[images/thumbnails/rh record note_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 Each note contains a header (displaying the type of note), the content, and the author. Clicking on the author will display the user's details and allow you to connect with that user, or quickly compose a message.
 
 <a href="images/lg/rh note author details.png">[[images/thumbnails/rh note author details_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 #### Adding Notes
 
@@ -88,6 +115,9 @@ Clicking the 'Add Note' button will present you with a dialog for text entry. NO
 
 <a href="images/lg/rh add note.png">[[images/thumbnails/rh add note_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 #### Filtering Notes
 
@@ -95,6 +125,9 @@ The 'Filter Notes' dropdown provides a selection of options to limit the types o
 
 <a href="images/lg/rh record filter menu.png">[[images/thumbnails/rh record filter menu_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 ### Profile
 
@@ -107,3 +140,4 @@ While working with a patient record, if you have a period of inactivity (where y
 
 <a href="images/lg/rh expired session.png">[[images/thumbnails/rh expired session_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
