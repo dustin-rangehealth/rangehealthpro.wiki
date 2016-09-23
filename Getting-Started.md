@@ -19,6 +19,10 @@ On the signup page, enter your Full Name (ie. your display name, that will be pr
 
 <a href="images/lg/rh signup.png">[[images/thumbnails/rh signup_tn.jpg]]
 _(Click for larger view)_ </a>
+> An empty signup screen
+
+***
+
 
 Last, create a new passphrase for your account that meets the passphrase requirements. For additional information that will help you create a secure, memorable passphrase, click on 'Learn more about passphrases' directly below the passphrase requirements.
 
