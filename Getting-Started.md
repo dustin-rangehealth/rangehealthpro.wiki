@@ -61,7 +61,7 @@ You will receive an email to confirm you have access to the registered account. 
 
 <a href="images/lg/rh confirm email.png">[[images/thumbnails/rh confirm email_tn.jpg]]
 _(Click for larger view)_ </a>
-> A user has received an email indicating that they have signed up successfully. Clicking the button will finalize the registration.
+> A new user has received an email indicating that they have signed up successfully. Clicking the button will finalize the registration.
 
 ***
 
@@ -69,6 +69,9 @@ Clicking 'Confirm Your Email' will complete the registration process, and allow 
 
 <a href="images/lg/rh account confirmed.png">[[images/thumbnails/rh account confirmed_tn.jpg]]
 _(Click for larger view)_ </a>
+> A new user has confirmed their email address by clicking the button in the email.
+
+***
 
 <a name="login" />
 ## Logging In
@@ -77,6 +80,9 @@ When presented with the login screen, enter your registered credentials and clic
 
 <a href="images/lg/rh login 2.png">[[images/thumbnails/rh login 2_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 ### Errors
 
