@@ -1,6 +1,6 @@
 ## Contents
 1. <a href="#receiving">Receiving Messages</a>
-1. <a href="#sending">Sending Messages</a>
+1. <a href="#sending">Sending a New Message</a>
 
 Users that are registered in both RangeHealthPro and a connected EMR have additional privileges within their EMR environment. Specifically, EMR users (that have registered with RangeHealthPro) can send and receive messages directly from their EMR client. Messages are sent using the same 'New Message Dialog', and incoming messages are displayed in the EMR's Messaging Inbox.
 
