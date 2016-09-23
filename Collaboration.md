@@ -18,11 +18,9 @@ If you know the patient's name, you can use the search bar in the top-left of th
 _(Click for larger view)_ </a>
 > A user entering 'test' in the search bar. Two professional records have been returned and no patient records. The bottom option links directly to an Advanced Search (for EMR administrators only).
 
-If the search bar does not reveal the desired patient record, you can browse all patient records that are connected to your user account (through collaboration requests, as discussed [here](<empty>)). Click on the profile menu (top-left) and select 'Connections'. In the resulting list, you will see all colleagues and patients connected to your account. Select the patient to view their record. 
-
->> > 
-
 ***
+
+If the search bar does not reveal the desired patient record, you can browse all patient records that are connected to your user account (through collaboration requests, as discussed [here](<empty>)). Click on the profile menu (top-left) and select 'Connections'. In the resulting list, you will see all colleagues and patients connected to your account. Select the patient to view their record. 
 
 If you do not see the patient in the list, then your account is not currently connected to that patient and you will need to request access from a care team member by sending them a message.
 
