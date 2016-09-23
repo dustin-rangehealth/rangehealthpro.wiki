@@ -123,7 +123,7 @@ _(Click for larger view)_ </a>
 
 ***
 
-> Advanced searches use EMR connectivity to find patient records that have NOT been web-enabled. As a result, these searches can take upwards of 60 seconds or more to complete.
+**Note:** Advanced searches use EMR connectivity to find patient records that have NOT been web-enabled. As a result, these searches can take upwards of 60 seconds or more to complete.
 
 The Advanced Search page will be displayed with any results from the EMR search. If you are permitted, clicking on the patient name will display a dialog through which you can web-enable the patient for online display.
 
@@ -133,11 +133,12 @@ _(Click for larger view)_ </a>
 
 ***
 
-> If you do not have an existing connection to the patient in the EMR (that is, you haven't made any entries on the record) then you will not have the option to web-enable the patient.)
+**Note:** If you do not have an existing connection to the patient in the EMR (that is, you haven't made any entries on the record) then you will not have the option to web-enable the patient.)
 
 <a href="images/lg/rh web enable.png">[[images/thumbnails/rh web enable_tn.jpg]]
 _(Click for larger view)_ </a>
 > An EMR user web-enabling the patient record for 'Tester SGBCHC'. Flipping the switch to 'Yes' confirms the action and starts the process of making the patient record available in RangeHealthPro. This action can take more than 5 minutes to complete.
+
 ***
 
 <a name='auditing'/>
