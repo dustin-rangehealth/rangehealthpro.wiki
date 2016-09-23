@@ -61,6 +61,9 @@ You will receive an email to confirm you have access to the registered account. 
 
 <a href="images/lg/rh confirm email.png">[[images/thumbnails/rh confirm email_tn.jpg]]
 _(Click for larger view)_ </a>
+> A user has received an email indicating that they have signed up successfully. Clicking the button will finalize the registration.
+
+***
 
 Clicking 'Confirm Your Email' will complete the registration process, and allow you login to your new account.
 
