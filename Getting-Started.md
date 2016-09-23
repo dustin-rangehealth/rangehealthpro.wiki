@@ -35,7 +35,7 @@ _(Click for larger view)_ </a>
 <a href="images/lg/rh passphrase info.png">[[images/thumbnails/rh passphrase info_tn.jpg]]
 _(Click for larger view)_ </a>
 
-By default, your passphrase will be hidden from view to prevent it from being seen by any unexpected onlookers. If you are in a private location or can otherwise conceal your screen, you can display your passphrase as plain-text by clicking the 'eye' button to the right of the passphrase field. Displaying your passphrase will allow you to double-check that it is, in fact, consistent with your desired value. When you are satisfied with your entries for name, email, and passphrase, click 'Sign Up' to complete your registration.
+By default, your passphrase will be hidden from view to prevent it from being seen by any unexpected onlookers. If you are in a private location or can otherwise conceal your screen, you can display your passphrase as plain-text by clicking the _eye_ button to the right of the passphrase field. Displaying your passphrase will allow you to double-check that it is, in fact, consistent with your desired value. When you are satisfied with your entries for name, email, and passphrase, click 'Sign Up' to complete your registration.
 
 <a href="images/lg/rh signup completed.png">[[images/thumbnails/rh signup completed_tn.jpg]]
 _(Click for larger view)_ </a>
