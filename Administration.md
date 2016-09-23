@@ -102,8 +102,8 @@ _(Click for larger view)_ </a>
 <a href="images/lg/rh web enable.png">[[images/thumbnails/rh web enable_tn.jpg]]
 _(Click for larger view)_ </a>
 
-<a name='audit'/>
-## Audit logs
+<a name='auditing'/>
+## Auditing Activity
 
 Within the application, you can audit user activity to ensure the tools are being used appropriately. Select 'Organizations' from the Navigation menu, then choose an organization from the list that you administrate and click on the 'Audit' button (top-right on Desktop). You will be presented with a variety of options for generating an audit report.
 
