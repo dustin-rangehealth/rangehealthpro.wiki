@@ -90,9 +90,17 @@ Entering incorrect credentials will result in an error message - correct your cr
 
 <a href="images/lg/rh login failure.png">[[images/thumbnails/rh login failure_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
+
 
 <a href="images/lg/rh login failure 2.png">[[images/thumbnails/rh login failure 2_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
+
 
 <a name="forgot" />
 ## Resetting Your Password
@@ -101,6 +109,10 @@ In the event that you believe you have forgotten your password, click on the 'Fo
 
 <a href="images/lg/rh forgot password completed.png">[[images/thumbnails/rh forgot password completed_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
+
 
 NOTE: If you have not successfully registered this email in the past, you will not receive an email despite the message saying that an email has been sent. In this case, it is possible that the email you registered was different from the one you have entered, or was typed incorrectly. To recover the original email used, search your email history, then return to reset the passphrase for the correct account.
 
@@ -108,12 +120,18 @@ You will receive an email asking you to reset your passphrase. Click 'Reset Your
 
 <a href="images/lg/rh password reset email.png">[[images/thumbnails/rh password reset email_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
+
 
 Clicking the reset button will take you to the passphrase reset form in your browser. The email address field will already be defaulted to your email. Enter a new passphrase, following the same rules for a strong passphrase as described above. When you are satisfied with the new passphrase, click the 'Confirm' button to complete the process.
 
 <a href="images/lg/rh reset passphrase filled in 2.png">[[images/thumbnails/rh reset passphrase filled in 2_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
 
+***
 
 <a name="first" />
 ## First Login
@@ -122,3 +140,4 @@ After your first successful login to the application, you will be presented with
 
 <a href="images/lg/rh first login.png">[[images/thumbnails/rh first login_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
