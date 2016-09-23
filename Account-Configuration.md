@@ -10,6 +10,10 @@ Customizing your profile will personalize your experience, and help your colleag
 
 <a href="images/lg/rh profile menu 2.png">[[images/thumbnails/rh profile menu 2_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
+
 
 ### Profile Image
 
@@ -17,6 +21,9 @@ To begin customizing your profile image, click the placeholder image. You will b
 
 <a href="images/lg/rh edit profile.png">[[images/thumbnails/rh edit profile _tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 ### Two-step Verification
 
@@ -26,6 +33,9 @@ Additionally, two-step verification can be configured in this section. When enab
 
 <a href="images/lg/rh edit profile 2.png">[[images/thumbnails/rh edit profile 2_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 <a name='email'>
 ### Email Notifications
@@ -34,6 +44,9 @@ In the cases where you are not actively using RangeHealthPro, email notification
 
 <a href="images/lg/rh edit profile 3.png">[[images/thumbnails/rh edit profile 3_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 <a name="membership" />
 ## Requesting Membership
@@ -42,21 +55,33 @@ The next step in configuring your account is gaining membership to the appropria
 
 <a href="images/lg/rh orgs not connected.png">[[images/thumbnails/rh orgs not connected_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 Find your desired organization and click 'View'. Assuming you have not already been granted membership, this organization will be marked private for your user account. If you are certain this is your organization, click 'Request to Join'. The organizational administrator will be contacted with your request. When the administrator has accepted or rejected your request, expect to receive a message response. If you have enabled email notifications, you will receive an email when the message arrives.
 
 <a href="images/lg/rh org private.png">[[images/thumbnails/rh org private_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 If the organizational administrator accepts your request, the list of organizations will be updated to reflect your new membership status. Click 'View' on the organization to see a list of the other members.
 
 <a href="images/lg/rh orgs connected.png">[[images/thumbnails/rh orgs connected_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 This list displays all users that are now accessible via messaging and available for collaboration requests.
 
 <a href="images/lg/rh org member action menu.png">[[images/thumbnails/rh org member action menu_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 <a name="record" />
 ## Accessing a Patient Record
@@ -69,11 +94,17 @@ To send a message, click 'Messages' from the Navigation menu, then 'Compose'. Cl
 
 <a href="images/lg/rh new message request patient access 2.png">[[images/thumbnails/rh new message request patient access 2_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 Once sent, you can view it and any other sent messages by clicking 'Messages' from the Navigation menu, then 'Inbox' and selecting 'Sent'.
 
 <a href="images/lg/rh sent messages.png">[[images/thumbnails/rh sent messages_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 ### Receiving a Collaboration Request
 
@@ -81,10 +112,16 @@ When your organizational administrator receives your message, they will decide w
 
 <a href="images/lg/rh toolbar request menu.png">[[images/thumbnails/rh toolbar request menu_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 Click on the Bell icon to view the notification, then click on the notification to view the list of requests. From there, click on a specific request, review the details and decide whether to accept or reject the request. Additionally, you can accept/reject requests in bulk by clicking the checkboxes in the list and selecting the 'Check' (Accept) or 'X' (Reject) button.
 
 <a href="images/lg/rh request list.png">[[images/thumbnails/rh request list_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 At this point, you should have personalized your user profile, been granted membership to an organization, and accepted a collaboration request for a patient. For instructions on viewing the patient's record and collaborating with colleagues, click [here](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Collaboration).
