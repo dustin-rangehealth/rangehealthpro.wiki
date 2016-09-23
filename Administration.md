@@ -48,11 +48,11 @@ _(Click for larger view)_ </a>
 
 ***
 
-Click the 'Bell' icon, then select the dropdown menu to display the list of pending requests. Click on an entry in the list to display the details of the membership request.
+Click the _Bell_ icon, then select the dropdown menu to display the list of pending requests. Click on an entry in the list to display the details of the membership request.
 
 <a href="images/lg/rh membership request.png">[[images/thumbnails/rh membership request_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user's list of requests.
 
 ***
 
