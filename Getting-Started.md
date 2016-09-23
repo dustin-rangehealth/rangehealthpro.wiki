@@ -28,10 +28,9 @@ Last, create a new passphrase for your account that meets the passphrase require
 
 <a href="images/lg/rh signup passphrase rules.png">[[images/thumbnails/rh signup passphrase rules_tn.jpg]]
 _(Click for larger view)_ </a>
-> A user has entered 
+> A user has entered their name, email address, and the first character of their desired passphrase. A progress bar displays below, indicating the current strength of the entered passphrase, and any unmet rules.
 
 ***
-
 
 <a href="images/lg/rh passphrase info.png">[[images/thumbnails/rh passphrase info_tn.jpg]]
 _(Click for larger view)_ </a>
