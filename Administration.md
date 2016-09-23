@@ -148,7 +148,7 @@ Within the application, you can audit user activity to ensure the tools are bein
 
 <a href="images/lg/rh org audit.png">[[images/thumbnails/rh org audit_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A blank audit form.
 
 ***
 
@@ -161,7 +161,7 @@ Choose from the following actions to audit:
 
 <a href="images/lg/rh org audit type search.png">[[images/thumbnails/rh org audit type search_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> Selecting an audit report type.
 
 ***
 
@@ -169,7 +169,7 @@ Once you have selected an action type, results will appear for today's date. To 
 
 <a href="images/lg/rh org audit date range.png">[[images/thumbnails/rh org audit date range_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> Selecting a start and end date for the report.
 
 ***
 
@@ -179,7 +179,7 @@ Updated results will appear below the search filters, displaying user informatio
 
 <a href="images/lg/rh org audit results.png">[[images/thumbnails/rh org audit results_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> Sample report of all logins from September 6th to 13th. 
 
 ***
 
@@ -190,7 +190,7 @@ There are a variety of reasons why you may need to change a user's view permissi
 
 <a href="images/lg/rh message reply details.png">[[images/thumbnails/rh message reply details_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user, indirectly requesting increased view permissions from their administrator.
 
 ***
 
@@ -198,7 +198,7 @@ To make a change to a user's view permissions, first select their organization f
 
 <a href="images/lg/rh org member action edit.png">[[images/thumbnails/rh org member action edit_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> An administrator selecting 'Edit' from the list of organization members.
 
 ***
 
@@ -206,7 +206,7 @@ In the resulting dialog, if you would like to make any changes to a user's title
 
 <a href="images/lg/rh org member edit dialog 2.png">[[images/thumbnails/rh org member edit dialog 2_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> The member details for Nelson Q Pearson.
 
 ***
 
@@ -219,7 +219,7 @@ From the 'View privileges' dropdown, select one of the following levels:
 
 <a href="images/lg/rh member edit 2.png">[[images/thumbnails/rh member edit 2_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> The list of available view permissions.
 
 ***
 
@@ -227,7 +227,7 @@ Additionally, a user can be assigned administrative rights from this dialog. NOT
 
 <a href="images/lg/rh member edit 3.png">[[images/thumbnails/rh member edit 3_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> Setting Nelson Q Pearson's view permissions to 'Limited Notes'.
 
 ***
 
