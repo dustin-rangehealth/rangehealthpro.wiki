@@ -37,7 +37,7 @@ _(Click for larger view)_ </a>
 
 ### Email confirmation
 
-You will receive an email to confirm you have access to the registered account. NOTE: if you receive this email, and you DID NOT initiate the sign up process, DO NOT confirm the email address. Report the incident to support@rangehealth.com
+You will receive an email to confirm you have access to the registered account. If you successfully registered and you do not receive an email, contact support@rangehealth.com for further assistance. NOTE: if you receive this email, and you DID NOT initiate the sign up process, DO NOT confirm the email address and report the incident to support@rangehealth.com.
 
 <a href="images/lg/rh confirm email.png">[[images/thumbnails/rh confirm email_tn.jpg]]
 _(Click for larger view)_ </a>
