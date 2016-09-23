@@ -5,7 +5,8 @@ The RangeHealthPro Health Professional Access-point provides a suite of browser-
 All services provided by the health professional access-point are available by visiting rangehealthpro.com, for users with valid account credentials.
 
 ## Contents
-1. <a href="#create">Creating An Account</a>
-1. <a href="#login">Logging In</a>
-1. <a href="#forgot">Resetting Your Password</a>
-1. <a href="#first">First Login</a>
+* [Getting Started](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Getting-Started)
+* [Account Configuration](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Account-Configuration)
+* [Collaboration](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Collaboration)
+* [EMR Integration](https://github.com/dustin-rangehealth/rangehealthpro/wiki/EMR-Integration)
+* [Administration](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Administration)
