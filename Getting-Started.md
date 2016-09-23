@@ -42,7 +42,7 @@ By default, your passphrase will be hidden from view to prevent it from being se
 
 <a href="images/lg/rh signup completed.png">[[images/thumbnails/rh signup completed_tn.jpg]]
 _(Click for larger view)_ </a>
-> A new user has filled-in the sign up form, complete with strong passphrase.
+> A new user has filled-in the sign up form, complete with strong passphrase. The user has revealed the passphrase as plain text.
 
 ***
 
