@@ -65,7 +65,7 @@ When you receive a membership request, you can take one of the following three a
 
 <a href="images/lg/rh membership request details.png">[[images/thumbnails/rh membership request details_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> Displaying a request from Nelson Q Pearson, requesting membership to the Medisystem Pharmacy organization. The user has displayed the options for accepting the request with additional view permissions.
 
 ***
 
@@ -78,7 +78,7 @@ Depending on your role in the organization, you may be responsible for granting 
 
 <a href="images/lg/rh connect user.png">[[images/thumbnails/rh connect user_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user's details, with pending connection.
 
 ***
 
