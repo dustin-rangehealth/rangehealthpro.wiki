@@ -80,7 +80,7 @@ When presented with the login screen, enter your registered credentials and clic
 
 <a href="images/lg/rh login 2.png">[[images/thumbnails/rh login 2_tn.jpg]]
 _(Click for larger view)_ </a>
-> A user entering their credentials in the login screen. The user has entered the wrong email address. Upon clicking 'Login' they will receive an error message.
+> A user entering their credentials in the login screen. The user has entered the wrong email address. Upon clicking 'Log in' they will receive an error message.
 
 ***
 
