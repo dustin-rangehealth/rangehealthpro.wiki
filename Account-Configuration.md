@@ -87,4 +87,4 @@ Click on the Bell icon to view the notification, then click on the notification 
 <a href="images/lg/rh request list.png">[[images/thumbnails/rh request list_tn.jpg]]
 _(Click for larger view)_ </a>
 
-At this point, you should have personalized your user profile, been granted membership to an organization, and accepted a collaboration request for a patient. For instructions on viewing the patient's record and collaborating with colleagues, click here.
+At this point, you should have personalized your user profile, been granted membership to an organization, and accepted a collaboration request for a patient. For instructions on viewing the patient's record and collaborating with colleagues, click [here](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Collaboration).
