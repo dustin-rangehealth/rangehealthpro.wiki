@@ -132,7 +132,7 @@ Updated results will appear below the search filters, displaying user informatio
 <a href="images/lg/rh org audit results.png">[[images/thumbnails/rh org audit results_tn.jpg]]
 _(Click for larger view)_ </a>
 
-<a name='permssions'/>
+<a name='permissions'/>
 ## Upgrading View Permissions
 
 There are a variety of reasons why you may need to change a user's view permissions within their organization. As mentioned previously, you can (and should, whenever possible) assign the appropriate view permissions when granting membership. If the incorrect view permissions were granted or the user's role has changed within the organization, these permissions can be changed. Users will, at times, self-identify as requiring additional permissions and you will receive a message (through RangeHealthPro or externally) requesting the change. In some cases, the message will clearly request additional view permissions; in others, the message will simply refer to the user being able to see too little (or perhaps too much) of a patient's record.
