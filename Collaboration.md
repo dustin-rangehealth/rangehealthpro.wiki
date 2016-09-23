@@ -1,5 +1,5 @@
 ## Contents
-1. <a href="#access">Find a Patient Record</a>
+1. <a href="#access">Finding a Patient Record</a>
 1. <a href="#work">Working with a Record</a>
 1. <a href="#session">Session Expiration</a>
 
