@@ -14,7 +14,7 @@ If you know the patient's name, you can use the search bar in the top-left of th
 
 <a href="images/lg/rh toolbar search results.png">[[images/thumbnails/rh toolbar search results_tn.jpg]]
 _(Click for larger view)_ </a>
-> A user entering '
+> A user entering 'test' in the search bar. Two professional records have been returned and no patient records. The bottom option links directly to an Advanced Search (for EMR administrators only).
 
 **Note:** You can also use the search bar to find colleague users. Once found, click the popup menu to view the user's details. From there, you can quickly message them or forward a patient's record.
 
