@@ -17,7 +17,7 @@ New users have the ability to sign up with RangeHealthPro at their own discretio
 
 <a href="images/lg/rh navigation bar.png">[[images/thumbnails/rh navigation bar_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> Navigation bar, with 'Organizations' selected. The Navigation bar can be hidden with the hide/show button to the left of the search field in the toolbar.
 
 ***
 
@@ -25,7 +25,7 @@ If the organization does not exist, select 'Create a new organization' (top-righ
 
 <a href="images/lg/rh create new org.png">[[images/thumbnails/rh create new org_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> Click this button to create a new organization. Found on the list of organizations.
 
 ***
 
@@ -33,7 +33,7 @@ Enter the name of the organization, and add an image that identifies the organiz
 
 <a href="images/lg/rh new org dialog.png">[[images/thumbnails/rh new org dialog_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> Creating a new organization.
 
 ***
 
@@ -44,7 +44,7 @@ With the organization created, newly registered users can request membership. Wh
 
 <a href="images/lg/rh admin toolbar.png">[[images/thumbnails/rh admin toolbar_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user's toolbar, displaying 21 new message notifications and 1 new request.
 
 ***
 
