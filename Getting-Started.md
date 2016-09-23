@@ -42,11 +42,18 @@ By default, your passphrase will be hidden from view to prevent it from being se
 
 <a href="images/lg/rh signup completed.png">[[images/thumbnails/rh signup completed_tn.jpg]]
 _(Click for larger view)_ </a>
+> A new user has filled-in the sign up form, complete with strong passphrase.
+
+***
 
 If successful, you will be presented with a message displaying the registered email address. Double-check at this point that the email displayed matches your email address. If it does not, contact support@rangehealth.com for further assistance.
 
 <a href="images/lg/rh registration successful.png">[[images/thumbnails/rh registration successful_tn.jpg]]
 _(Click for larger view)_ </a>
+
+> A dialog displays the newly registered email address.
+
+***
 
 ### Email confirmation
 
