@@ -15,7 +15,7 @@ _(Click for larger view)_ </a>
 
 ***
 
-On the signup page, enter your Full Name (ie. your display name, that will be presented to other users) and Email Address.
+On the signup page, enter your Full Name (ie. your display name, that will be presented to other users) and Email Address. Likely, you should use your professional email address (not your personal email) to register.
 
 <a href="images/lg/rh signup.png">[[images/thumbnails/rh signup_tn.jpg]]
 _(Click for larger view)_ </a>
