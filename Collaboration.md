@@ -31,7 +31,7 @@ You should now be viewing the desired patient record. There are three distinct s
 
 <a href="images/lg/rh record no permissions.png">[[images/thumbnails/rh record no permissions_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user has accessed a connected patient record. Their access is limited to demographic information.
 
 ***
 
@@ -39,7 +39,7 @@ _(Click for larger view)_ </a>
 
 <a href="images/lg/rh message reply.png">[[images/thumbnails/rh message reply_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user is composing a follow-up message, requesting that their view permissions be upgraded to allow them to see the notes in a patient's record.
 
 ***
 
@@ -47,7 +47,7 @@ With full view permissions, the notes section will be populated.
 
 <a href="images/lg/rh record w notes.png">[[images/thumbnails/rh record w notes_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user has refreshed the same, connected patient record. Their access has been upgraded to allow them to see some of the chronological note information.
 
 ***
 
@@ -57,7 +57,7 @@ In the Demographics section (top-right on Desktop), you will find the patient's 
 
 <a href="images/lg/rh record demographics.png">[[images/thumbnails/rh record demographics_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> Patient demographic information, with buttons to communicate with colleagues.
 
 ***
 
@@ -65,7 +65,7 @@ Click the 'Discuss' button to compose a message about this patient.
 
 <a href="images/lg/rh new message w patient .png">[[images/thumbnails/rh new message w patient _tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> Composing a message, with patient attached.
 
 ***
 
@@ -77,7 +77,7 @@ Use the 'Request Collaboration' dialog to bring a colleague into the care team a
 
 <a href="images/lg/rh request collaboration name search.png">[[images/thumbnails/rh request collaboration name search_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> Starting a referral. 
 
 ***
 
@@ -85,7 +85,7 @@ Last, enter the body of the referral, containing a description of the reason for
 
 <a href="images/lg/rh request collaboration.png">[[images/thumbnails/rh request collaboration_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> Completing a referral.
 
 ***
 
@@ -97,7 +97,7 @@ All notes in the patient's medical record are displayed in chronological order (
 
 <a href="images/lg/rh record note.png">[[images/thumbnails/rh record note_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A example _Form_ note, with attachment. Clicking the image preview will display the full PDF.
 
 ***
 
@@ -105,7 +105,7 @@ Each note contains a header (displaying the type of note), the content, and the 
 
 <a href="images/lg/rh note author details.png">[[images/thumbnails/rh note author details_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> Details of user that created the note.
 
 ***
 
@@ -115,7 +115,7 @@ Clicking the 'Add Note' button will present you with a dialog for text entry. NO
 
 <a href="images/lg/rh add note.png">[[images/thumbnails/rh add note_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user creating a note. Clicking the button will add the note to the patient's record (viewable in RangeHealthPro only).
 
 ***
 
@@ -125,7 +125,7 @@ The 'Filter Notes' dropdown provides a selection of options to limit the types o
 
 <a href="images/lg/rh record filter menu.png">[[images/thumbnails/rh record filter menu_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user looking at the filter options.
 
 ***
 
@@ -140,4 +140,4 @@ While working with a patient record, if you have a period of inactivity (where y
 
 <a href="images/lg/rh expired session.png">[[images/thumbnails/rh expired session_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user has been automatically logged out after a few minutes of inactivity. This dialog displays on the login screen, providing an explanation for the logout.
