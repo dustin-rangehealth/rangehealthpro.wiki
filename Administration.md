@@ -227,7 +227,7 @@ Additionally, a user can be assigned administrative rights from this dialog. NOT
 
 <a href="images/lg/rh member edit 3.png">[[images/thumbnails/rh member edit 3_tn.jpg]]
 _(Click for larger view)_ </a>
-> Setting Nelson Q Pearson's view permissions to 'Limited Notes'.
+> Setting Nelson Q Pearson's view permissions to 'Limited notes'.
 
 ***
 
