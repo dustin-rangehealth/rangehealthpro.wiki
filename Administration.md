@@ -65,6 +65,8 @@ Should you wish to grant the user access to the patient record, search out the p
 <a href="images/lg/rh request collaboration 2.png">[[images/thumbnails/rh request collaboration 2_tn.jpg]]
 _(Click for larger view)_ </a>
 
+If you would like to remove a user from an organization, disable a user's access to a particular patient record, or if you have any other questions relating to membership and collaboration requests, contact us at support@rangehealth.com.
+
 ## Web-Enabling a Patient
 
 When a RangeHealthPro user requires access to a patient's medical record, the patient must first be enabled for web access. Likely, the action of web-enabling a patient's record will be associated with a manual process that gains patient consent beforehand.
@@ -94,48 +96,69 @@ Within the application, you can audit user activity to ensure the tools are bein
 _(Click for larger view)_ </a>
 
 Choose from the following actions to audit:
-* **Logins**
-* **Record Access**
-* **Notes**
-* **Messages**
-* **Referral**
+* **Logins**: Shows all logins for users in the organization.
+* **Record Access**: Shows all records accessed for patients in this organization.
+* **Notes**: By creator, shows all notes created by users in this organization. By patient, shows all notes created for patients in this organization.
+* **Messages**: By author, shows all messages sent by users in this organization. By target, shows all messages received by users in this organization. By patient, shows all messages associated with patients in this organization.
+* **Referral**: By author, shows all collaboration requests sent by users in this organization. By target, shows all collaboration requests received by users in this organization. By patient, shows all collaboration requests associated with patients in this organization.
 
 <a href="images/lg/rh org audit type search.png">[[images/thumbnails/rh org audit type search_tn.jpg]]
 _(Click for larger view)_ </a>
 
+Once you have selected an action type, results will appear for today's date. To select an alternate date range, focus the 'Dates' field and select a start and end date for your report.
+
 <a href="images/lg/rh org audit date range.png">[[images/thumbnails/rh org audit date range_tn.jpg]]
 _(Click for larger view)_ </a>
+
+Updated results will appear below the search filters, displaying user information, timestamp, and any additional details/description relevant to the action type.
+
+> Keep in mind: common action types in combination with large date ranges can generate lengthy search queries that take significant time to process and produce unwieldy result sets. Limit date ranges to 1-2 days whenever possible.
 
 <a href="images/lg/rh org audit results.png">[[images/thumbnails/rh org audit results_tn.jpg]]
 _(Click for larger view)_ </a>
 
 ## Upgrading View Permissions
 
+There are a variety of reasons why you may need to change a user's view permissions within their organization. As mentioned previously, you can (and should, whenever possible) assign the appropriate view permissions when granting membership. If the incorrect view permissions were granted or the user's role has changed within the organization, these permissions can be changed. Users will, at times, self-identify as requiring additional permissions and you will receive a message (through RangeHealthPro or externally) requesting the change. In some cases, the message will clearly request additional view permissions; in others, the message will simply refer to the user being able to see too little (or perhaps too much) of a patient's record.
+
 <a href="images/lg/rh message reply details.png">[[images/thumbnails/rh message reply details_tn.jpg]]
 _(Click for larger view)_ </a>
+
+To make a change to a user's view permissions, first select their organization from the list, then find the user's name in the list of the organization's members (using your browser's 'Find' function, if needed). From the 'Actions' menu next to the user, select 'Edit...'.
 
 <a href="images/lg/rh org member action edit.png">[[images/thumbnails/rh org member action edit_tn.jpg]]
 _(Click for larger view)_ </a>
 
+In the resulting dialog, if you would like to make any changes to a user's title with the organization, you can do that here. Otherwise, focus in on the 'Permissions' section of the dialog.
+
 <a href="images/lg/rh org member edit dialog 2.png">[[images/thumbnails/rh org member edit dialog 2_tn.jpg]]
 _(Click for larger view)_ </a>
+
+From the 'View privileges' dropdown, select one of the following levels:
+* **Demographics only** is the default level, and provides the lowest level of access to the patient. 'Care-team' 
+* **Profile** adds the patient's clinical summaries
+* **Care-team notes** provides the lowest level of access to the notes section, offering Forms and notes created in the application.
+* **Limited notes** provides an additional subset of notes from a connected EMR.
+* **Full access** as the name implies, provides access to all information available from both the application and the connected EMR.
 
 <a href="images/lg/rh member edit 2.png">[[images/thumbnails/rh member edit 2_tn.jpg]]
 _(Click for larger view)_ </a>
 
+Additionally, a user can be assigned administrative rights from this dialog. NOTE: once admin privileges have been given, they cannot be revoked. If these privileges are assigned accidentally, contact support@rangehealth.com for assistance.
+
 <a href="images/lg/rh member edit 3.png">[[images/thumbnails/rh member edit 3_tn.jpg]]
 _(Click for larger view)_ </a>
 
-## Partnerships
-
-## Support
-
-## Signing up an EMR User
+## Registering an EMR User
 
 When an EMR user registers in RangeHealthPro, it is critical that the two user account are associated with each other. Contact support@rangehealth.com and provide the user's full name, email address and EMR initials.
 
 ## Testing an EMR Upgrade
 
-- Send a message through RangeHealthPro to an EMR user
-- Search a patient's name in the Advanced Search section
-- Add a note to a patient's medical record, and confirm it is viewable in RangeHealthPro
+Each and every EMR upgrade has the possibility of introducing behaviour that breaks RangeHealthPro functionality. As a result, each upgrade should be accompanied by a small test suite, focusing on the three (3) core features of the application.
+
+* **Messaging:** Send a message through RangeHealthPro, to an EMR user account and verify the message is received in the EMR with the '@con' label and the appropriate 'Contact:' email or address book entry. Then, reply to the message in the EMR and verify the response is visible in RangeHealthPro
+* **Searching:** Search a patient's name in the Advanced Search section, and ensure the appropriate patient(s) are found.
+* **Record entries:** In the EMR, add a note to a medical record (for a patient previously web-enabled). Wait 15 minutes, then find the patient in RangeHealthPro and confirm the new note is present.
+
+If these features are functioning properly, you can carry forward with the updated version of the EMR.
