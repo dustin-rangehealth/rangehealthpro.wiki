@@ -101,7 +101,7 @@ Once sent, you can view it and any other sent messages by clicking 'Messages' fr
 
 <a href="images/lg/rh sent messages.png">[[images/thumbnails/rh sent messages_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> The user successfully sent a message and is now viewing it in their list of sent messages.
 
 ***
 
@@ -111,7 +111,7 @@ When your organizational administrator receives your message, they will decide w
 
 <a href="images/lg/rh toolbar request menu.png">[[images/thumbnails/rh toolbar request menu_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> The user received a request. A '1' appeared on the _Bell_ icon in their toolbar, notifying them of the request.
 
 ***
 
@@ -119,7 +119,7 @@ Click on the Bell icon to view the notification, then click on the notification 
 
 <a href="images/lg/rh request list.png">[[images/thumbnails/rh request list_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> The user's list of incoming requests.
 
 ***
 
