@@ -69,7 +69,7 @@ _(Click for larger view)_ </a>
 
 ***
 
-> In general, users should NOT require membership to more than one organization.
+**Note:** In general, users should NOT require membership to more than one organization.
 
 <a name='collaboration'/>
 ## Handling Collaboration Requests
