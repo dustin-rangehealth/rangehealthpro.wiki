@@ -38,4 +38,4 @@ Once the 'To:', 'Subject:', and 'Contact:' fields are completed, enter the text 
 
 <a href="images/lg/pss new message 2.png">[[images/thumbnails/pss new message 2_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A completed message, targeted to 'np@officemail.com' with a subject of 'Make Referral' and a body saying '<message text>'.
