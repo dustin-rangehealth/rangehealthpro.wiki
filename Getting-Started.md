@@ -11,6 +11,8 @@ If this is the first time you have visited the site, you will need to sign up fo
 
 <a href="images/lg/rh login.png">[[images/thumbnails/rh login_tn.jpg]]
 _(Click for larger view)_ </a>
+> An empty login screen
+***
 
 On the signup page, enter your Full Name (ie. your display name, that will be presented to other users) and Email Address.
 
