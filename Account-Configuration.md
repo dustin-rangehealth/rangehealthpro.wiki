@@ -10,10 +10,9 @@ Customizing your profile will personalize your experience, and help your colleag
 
 <a href="images/lg/rh profile menu 2.png">[[images/thumbnails/rh profile menu 2_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user has revealed the profile menu by clicking on their profile image in the toolbar.
 
 ***
-
 
 ### Profile Image
 
@@ -21,7 +20,7 @@ To begin customizing your profile image, click the placeholder image. You will b
 
 <a href="images/lg/rh edit profile.png">[[images/thumbnails/rh edit profile _tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user editing their name, email and profile image.
 
 ***
 
