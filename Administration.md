@@ -17,16 +17,25 @@ New users have the ability to sign up with RangeHealthPro at their own discretio
 
 <a href="images/lg/rh navigation bar.png">[[images/thumbnails/rh navigation bar_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 If the organization does not exist, select 'Create a new organization' (top-right on Desktop).
 
 <a href="images/lg/rh create new org.png">[[images/thumbnails/rh create new org_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 Enter the name of the organization, and add an image that identifies the organization. If you do not already have an appropriate image, we recommend grabbing a screenshot of the organizational logo from their website.
 
 <a href="images/lg/rh new org dialog.png">[[images/thumbnails/rh new org dialog_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 <a name='on-boarding'/>
 ## On-Boarding a New User
@@ -35,11 +44,17 @@ With the organization created, newly registered users can request membership. Wh
 
 <a href="images/lg/rh admin toolbar.png">[[images/thumbnails/rh admin toolbar_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 Click the 'Bell' icon, then select the dropdown menu to display the list of pending requests. Click on an entry in the list to display the details of the membership request.
 
 <a href="images/lg/rh membership request.png">[[images/thumbnails/rh membership request_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 In the details, you will see the author and time of the request, along with text describing the purpose of the request. We highly recommend that the contents of the request contain a secret code or passphrase. The code/passphrase should then be exchanged via phone/SMS/email, etc. Using a code/passphrase and verifying it through a mechanism outside of RangeHealthPro will help to ensure the authenticity of the request.
 
@@ -50,6 +65,9 @@ When you receive a membership request, you can take one of the following three a
 
 <a href="images/lg/rh membership request details.png">[[images/thumbnails/rh membership request details_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 > In general, users should NOT require membership to more than one organization.
 
@@ -60,11 +78,17 @@ Depending on your role in the organization, you may be responsible for granting 
 
 <a href="images/lg/rh connect user.png">[[images/thumbnails/rh connect user_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 Once connected, users can request access to a patient's record by sending you a message (as described here). These messages will appear in your messaging inbox.
 
 <a href="images/lg/rh message inbox 2.png">[[images/thumbnails/rh message inbox 2_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 Click on the message to read the full description. Should you require additional information, you can reply to the message here.
 
@@ -72,11 +96,17 @@ Click on the message to read the full description. Should you require additional
 
 <a href="images/lg/rh message details.png">[[images/thumbnails/rh message details_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 Should you wish to grant the user access to the patient record, search out the patient record (as described here), then click 'Refer' and issue the Collaboration Request. If you are not currently connected to the patient, you may need to Web-enable the patient first.
 
 <a href="images/lg/rh request collaboration 2.png">[[images/thumbnails/rh request collaboration 2_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 If you would like to remove a user from an organization, disable a user's access to a particular patient record, or if you have any other questions relating to membership and collaboration requests, contact us at support@rangehealth.com.
 
@@ -89,6 +119,9 @@ If you are an EMR-connected user, you can search for any patients in the EMR usi
 
 <a href="images/lg/rh advanced search progress.png">[[images/thumbnails/rh advanced search progress_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 > Advanced searches use EMR connectivity to find patient records that have NOT been web-enabled. As a result, these searches can take upwards of 60 seconds or more to complete.
 
@@ -96,11 +129,17 @@ The Advanced Search page will be displayed with any results from the EMR search.
 
 <a href="images/lg/rh advanced search results.png">[[images/thumbnails/rh advanced search results_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 > If you do not have an existing connection to the patient in the EMR (that is, you haven't made any entries on the record) then you will not have the option to web-enable the patient.)
 
 <a href="images/lg/rh web enable.png">[[images/thumbnails/rh web enable_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 <a name='auditing'/>
 ## Auditing Activity
@@ -109,6 +148,9 @@ Within the application, you can audit user activity to ensure the tools are bein
 
 <a href="images/lg/rh org audit.png">[[images/thumbnails/rh org audit_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 Choose from the following actions to audit:
 * **Logins**: Shows all logins for users in the organization.
@@ -119,11 +161,17 @@ Choose from the following actions to audit:
 
 <a href="images/lg/rh org audit type search.png">[[images/thumbnails/rh org audit type search_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 Once you have selected an action type, results will appear for today's date. To select an alternate date range, focus the 'Dates' field and select a start and end date for your report.
 
 <a href="images/lg/rh org audit date range.png">[[images/thumbnails/rh org audit date range_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 Updated results will appear below the search filters, displaying user information, timestamp, and any additional details/description relevant to the action type.
 
@@ -131,6 +179,9 @@ Updated results will appear below the search filters, displaying user informatio
 
 <a href="images/lg/rh org audit results.png">[[images/thumbnails/rh org audit results_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 <a name='permissions'/>
 ## Upgrading View Permissions
@@ -139,16 +190,25 @@ There are a variety of reasons why you may need to change a user's view permissi
 
 <a href="images/lg/rh message reply details.png">[[images/thumbnails/rh message reply details_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 To make a change to a user's view permissions, first select their organization from the list, then find the user's name in the list of the organization's members (using your browser's 'Find' function, if needed). From the 'Actions' menu next to the user, select 'Edit...'.
 
 <a href="images/lg/rh org member action edit.png">[[images/thumbnails/rh org member action edit_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 In the resulting dialog, if you would like to make any changes to a user's title with the organization, you can do that here. Otherwise, focus in on the 'Permissions' section of the dialog.
 
 <a href="images/lg/rh org member edit dialog 2.png">[[images/thumbnails/rh org member edit dialog 2_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 From the 'View privileges' dropdown, select one of the following levels:
 * **Demographics only** is the default level, and provides the lowest level of access to the patient. 'Care-team' 
@@ -159,11 +219,17 @@ From the 'View privileges' dropdown, select one of the following levels:
 
 <a href="images/lg/rh member edit 2.png">[[images/thumbnails/rh member edit 2_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 Additionally, a user can be assigned administrative rights from this dialog. NOTE: once admin privileges have been given, they cannot be revoked. If these privileges are assigned accidentally, contact support@rangehealth.com for assistance.
 
 <a href="images/lg/rh member edit 3.png">[[images/thumbnails/rh member edit 3_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 <a name='emr-user'/>
 ## Registering an EMR User
