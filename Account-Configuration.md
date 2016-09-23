@@ -32,7 +32,7 @@ Additionally, two-step verification can be configured in this section. When enab
 
 <a href="images/lg/rh edit profile 2.png">[[images/thumbnails/rh edit profile 2_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user with two-step verification disabled.
 
 ***
 
