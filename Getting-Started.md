@@ -80,7 +80,7 @@ When presented with the login screen, enter your registered credentials and clic
 
 <a href="images/lg/rh login 2.png">[[images/thumbnails/rh login 2_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user entering their credentials in the login screen. The user has entered the wrong email address. Upon clicking 'Login' they will receive an error message.
 
 ***
 
@@ -90,14 +90,14 @@ Entering incorrect credentials will result in an error message - correct your cr
 
 <a href="images/lg/rh login failure.png">[[images/thumbnails/rh login failure_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> The error received after every unsuccessful login.
 
 ***
 
 
 <a href="images/lg/rh login failure 2.png">[[images/thumbnails/rh login failure 2_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> The error received after a few unsuccessful logins in a row.
 
 ***
 
@@ -109,7 +109,7 @@ In the event that you believe you have forgotten your password, click on the 'Fo
 
 <a href="images/lg/rh forgot password completed.png">[[images/thumbnails/rh forgot password completed_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user resetting their passphrase.
 
 ***
 
@@ -120,7 +120,7 @@ You will receive an email asking you to reset your passphrase. Click 'Reset Your
 
 <a href="images/lg/rh password reset email.png">[[images/thumbnails/rh password reset email_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user has received the email with a link to reset their passphrase.
 
 ***
 
@@ -129,7 +129,7 @@ Clicking the reset button will take you to the passphrase reset form in your bro
 
 <a href="images/lg/rh reset passphrase filled in 2.png">[[images/thumbnails/rh reset passphrase filled in 2_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A user resetting their passphrase.
 
 ***
 
@@ -140,4 +140,4 @@ After your first successful login to the application, you will be presented with
 
 <a href="images/lg/rh first login.png">[[images/thumbnails/rh first login_tn.jpg]]
 _(Click for larger view)_ </a>
-> //empty
+> A new user has logged in to a blank dashboard.
