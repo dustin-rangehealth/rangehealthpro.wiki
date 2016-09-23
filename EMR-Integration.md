@@ -13,6 +13,9 @@ Received messages are displayed in the EMR Messaging Inbox in a similar fashion 
 
 <a href="images/lg/pss inbox.png">[[images/thumbnails/pss inbox_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 <a name='sending'/>
 ## Sending a New Message
@@ -21,6 +24,9 @@ To send a new message to a colleague using RangeHealthPro, you must first confir
 
 <a href="images/lg/pss new message.png">[[images/thumbnails/pss new message_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
+
+***
 
 This will autocomplete to 'any contact (@external)', denoting the message as destined for a target outside of the EMR environment. Enter a subject then tab to the 'Contact:' field. Carefully, enter the email address for the targeted colleague.
 
@@ -32,3 +38,4 @@ Once the 'To:', 'Subject:', and 'Contact:' fields are completed, enter the text 
 
 <a href="images/lg/pss new message 2.png">[[images/thumbnails/pss new message 2_tn.jpg]]
 _(Click for larger view)_ </a>
+> //empty
