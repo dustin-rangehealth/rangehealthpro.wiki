@@ -11,6 +11,7 @@
 As an administrator, you will have access to additional functionality allowing you to onboard and support users, as well as manage organizations. If you have registered a user account (following the instructions found here), and you feel you should have administrative privileges, contact support@rangehealth.com.
 
 <a name='management'/>
+
 ## Organizational Management
 
 New users have the ability to sign up with RangeHealthPro at their own discretion, but to access any significant functionality they will need to be granted membership to an organization. If you are responsible for administrative duties for an organization, first ensure that the organization has been created in the application. Click 'Organizations' from the Navigation menu, then browse through the list of organizations.
@@ -38,6 +39,7 @@ _(Click for larger view)_ </a>
 ***
 
 <a name='on-boarding'/>
+
 ## On-Boarding a New User
 
 With the organization created, newly registered users can request membership. When a request is made, a notification will appear in your toolbar.
@@ -72,6 +74,7 @@ _(Click for larger view)_ </a>
 **Note:** In general, users should NOT require membership to more than one organization.
 
 <a name='collaboration'/>
+
 ## Handling Collaboration Requests
 
 Depending on your role in the organization, you may be responsible for granting access to specific patient records as well. In this case, you will want to connect directly with newly onboarded users. To do so, click 'Organizations' from the Navigation bar, select the organization, and click on the new user. In the user details dialog, click 'Connect'.
@@ -111,6 +114,7 @@ _(Click for larger view)_ </a>
 If you would like to remove a user from an organization, disable a user's access to a particular patient record, or if you have any other questions relating to membership and collaboration requests, contact us at support@rangehealth.com.
 
 <a name='web-enabling'/>
+
 ## Web-Enabling a Patient
 
 When a RangeHealthPro user requires access to a patient's medical record, the patient must first be enabled for web access. Likely, the action of web-enabling a patient's record will be associated with a manual process that gains patient consent beforehand.
@@ -142,6 +146,7 @@ _(Click for larger view)_ </a>
 ***
 
 <a name='auditing'/>
+
 ## Auditing Activity
 
 Within the application, you can audit user activity to ensure the tools are being used appropriately. Select 'Organizations' from the Navigation menu, then choose an organization from the list that you administrate and click on the 'Audit' button (top-right on Desktop). You will be presented with a variety of options for generating an audit report.
@@ -184,6 +189,7 @@ _(Click for larger view)_ </a>
 ***
 
 <a name='permissions'/>
+
 ## Upgrading View Permissions
 
 There are a variety of reasons why you may need to change a user's view permissions within their organization. As mentioned previously, you can (and should, whenever possible) assign the appropriate view permissions when granting membership. If the incorrect view permissions were granted or the user's role has changed within the organization, these permissions can be changed. Users will, at times, self-identify as requiring additional permissions and you will receive a message (through RangeHealthPro or externally) requesting the change. In some cases, the message will clearly request additional view permissions; in others, the message will simply refer to the user being able to see too little (or perhaps too much) of a patient's record.
@@ -232,11 +238,13 @@ _(Click for larger view)_ </a>
 ***
 
 <a name='emr-user'/>
+
 ## Registering an EMR User
 
 When an EMR user registers in RangeHealthPro, it is critical that the two user account are associated with each other. Contact support@rangehealth.com and provide the user's full name, email address and EMR initials.
 
 <a name='emr-upgrade'/>
+
 ## Testing an EMR Upgrade
 
 Each and every EMR upgrade has the possibility of introducing behaviour that breaks RangeHealthPro functionality. As a result, each upgrade should be accompanied by a small test suite, focusing on the three (3) core features of the application.
