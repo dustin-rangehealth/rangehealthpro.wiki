@@ -119,6 +119,8 @@ If you would like to remove a user from an organization, disable a user's access
 
 ## Web-Enabling a Patient
 
+**Note:*** web-enabling is no longer required to provide access to a patient record. The process of web-enabling is now handled in the background the first time a patient record is viewed in the application.
+
 When a RangeHealthPro user requires access to a patient's medical record, the patient must first be enabled for web access. Likely, the action of web-enabling a patient's record will be associated with a manual process that gains patient consent beforehand.
 
 If you are an EMR-connected user, you can search for any patients in the EMR using the search box at the top of your screen. Type the patient name and then hit ENTER, we will perform an advanced search in the EMR to locate matching patients. Any results that are displayed below the search box while you are typing are already web-enabled and thus available for immediate display. 
