@@ -1,10 +1,23 @@
 ## Contents
+1. <a href="#invite">Receiving An Invitation</a>
 1. <a href="#create">Creating An Account</a>
 1. <a href="#login">Logging In</a>
 1. <a href="#forgot">Resetting Your Password</a>
 1. <a href="#first">First Login</a>
 
+<a name="invite" />
+
+## Receiving An Invitation
+
+If an administrator has invited you join an organization, you will receive the following email. Click 'Register' to follow the link to the registration page (described in detail below).
+
+<a href="images/lg/rh invite email.png">[[images/thumbnails/rh invite email_tn.jpg]]
+_(Click for larger view)_ </a>
+
+NOTE: You must receive an invitation to join before you can register for the application.
+
 <a name="create" />
+
 ## Creating An Account
 
 If this is the first time you have visited the site, you will need to sign up for an account. To sign up for a new account, click the 'Create an account' button at the bottom of the page.
@@ -74,6 +87,7 @@ _(Click for larger view)_ </a>
 ***
 
 <a name="login" />
+
 ## Logging In
 
 When presented with the login screen, enter your registered credentials and click 'Log in'. If you have not registered previously, see <a href="#create">Creating An Account</a> above.
@@ -103,6 +117,7 @@ _(Click for larger view)_ </a>
 
 
 <a name="forgot" />
+
 ## Resetting Your Password
 
 In the event that you believe you have forgotten your password, click on the 'Forgot Password?' option from the login screen. When presented with the 'Forgot your passphrase?' form, enter the email address of your registered account and click 'Send Reset Message'. 
@@ -134,6 +149,7 @@ _(Click for larger view)_ </a>
 ***
 
 <a name="first" />
+
 ## First Login
 
 After your first successful login to the application, you will be presented with a blank dashboard displaying summaries of the key functions of the application including messaging and medical record updates. The [next section](https://github.com/dustin-rangehealth/rangehealthpro/wiki/Account-Configuration) will help get you up-and-running by customizing your profile, sending your first message and collaborating with a patient's medical record.
