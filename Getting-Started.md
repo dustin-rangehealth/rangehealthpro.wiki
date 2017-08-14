@@ -14,7 +14,7 @@ If an administrator has invited you join an organization, you will receive the f
 <a href="images/lg/rh invite email.png">[[images/thumbnails/rh invite email_tn.jpg]]
 _(Click for larger view)_ </a>
 
-*Note*: You must receive an invitation to join before you can register for the application.
+**Note**: You must receive an invitation to join before you can register for the application.
 
 <a name="create" />
 
