@@ -11,7 +11,7 @@ A patient's medical record can be easily accessed in one of two ways:
 * search the patient's name (Recommended)
 * browse through all connected patients
 
-If you know the patient's name, PHN or EMR Id, you can use the Search page, available from the top-left of the navigation menu. Enter a minimum of 3 characters of the patient's name to see a full list of patients and users that match. To further filter the list, enter additional characters in the name. If you see the desired patient in the popup menu, select them from the list to view their record.
+If you know the patient's name, PHN or EMR Id, you can use the Search page, available from the top-left of the navigation menu. Enter a minimum of 3 characters of the patient's name to see a full list of patients and users that match. To further filter the list, enter additional characters in the name. If you see the desired patient in the results, select them from the list to view their record.
 
 **Note:** You can also use the search bar to find colleague users. Once found, click the popup menu to view the user's details. From there, you can quickly message them or refer a patient's record.
 
