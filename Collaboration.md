@@ -32,6 +32,8 @@ From these search results, you can easily view any accessible patient records by
 <a href="images/lg/request access.png">[[images/thumbnails/request access_tn.jpg]]
 _(Click for larger view)_ </a>
 
+The selected administrator will be notified of your request, and will be given the option to grant your request to access the record. 
+
 Additionally, you can browse all records that are connected to your user account (through collaboration requests, as discussed [here](<empty>)). Click on the profile menu (top-left) and select 'Connections'. In the resulting list, you will see all colleagues and patients connected to your account. Select the patient to view their record. 
 
 If you do not see the patient in the list, then your account is not currently connected to that patient and you will need to request access from a care team member by sending them a message.
