@@ -21,7 +21,13 @@ _(Click for larger view)_ </a>
 
 ***
 
-If the search bar does not reveal the desired patient record, you can browse all patient records that are connected to your user account (through collaboration requests, as discussed [here](<empty>)). Click on the profile menu (top-left) and select 'Connections'. In the resulting list, you will see all colleagues and patients connected to your account. Select the patient to view their record. 
+If the initial search does not reveal the desired patient record, you can browse all patient records in the EMR by clicking the option at the bottom of the results.
+
+<a href="images/lg/emr search.png">[[images/thumbnails/emr search_tn.jpg]]
+_(Click for larger view)_ </a>
+> A user search by EMR Patient Id. No results were found in the application. The user has selected One patient record is returned, already accessible through the application. The bottom option links directly to an 'Search the EMR', resulting in the desired patient displaying.
+
+Additionally, you can browse all records that are connected to your user account (through collaboration requests, as discussed [here](<empty>)). Click on the profile menu (top-left) and select 'Connections'. In the resulting list, you will see all colleagues and patients connected to your account. Select the patient to view their record. 
 
 If you do not see the patient in the list, then your account is not currently connected to that patient and you will need to request access from a care team member by sending them a message.
 
