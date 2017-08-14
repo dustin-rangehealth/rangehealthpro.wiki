@@ -17,7 +17,7 @@ If you know the patient's name, you can use the Search page, available from the 
 
 <a href="images/lg/universal search.png">[[images/thumbnails/universal search_tn.jpg]]
 _(Click for larger view)_ </a>
-> A user entering 'test' in the search bar. Two professional records have been returned and no patient records. The bottom option links directly to an Advanced Search (for EMR administrators only).
+> A user entering 'stayner' in the search bar. One patient record is returned, already accessible through the application. The bottom option links directly to an EMR Search.
 
 ***
 
@@ -26,6 +26,7 @@ If the search bar does not reveal the desired patient record, you can browse all
 If you do not see the patient in the list, then your account is not currently connected to that patient and you will need to request access from a care team member by sending them a message.
 
 <a name="work" />
+
 ## Working with a Record
 
 You should now be viewing the desired patient record. There are three distinct sections to the patient record: demographics, profile, and chronological notes. If you do not have full permissions to view the medical record notes, you will be presented with the following message. 
@@ -135,6 +136,7 @@ _(Click for larger view)_ </a>
 The Profile section (bottom-left on Desktop, directly beneath the demographics) provides a detailed summary of the patient, across a number of data types. In this section you will see summaries of Messages, Prescriptions, Allergies, etc, as well as links to the Prescription timeline and Lab table.
 
 <a name="session" />
+
 ## Session Expiration
 
 While working with a patient record, if you have a period of inactivity (where you are viewing medical data, but not performing any actions), your session will expire and you will automatically be logged out. This automatic log out is designed to prevent stale browser tabs from being used by unauthenticated users; it does not replace manual log outs. Users should log out after they finish using the application, to prevent unauthenticated users from viewing data as well. Session expiry occurs after five (5) minutes of inactivity.
