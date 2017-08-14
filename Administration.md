@@ -40,9 +40,11 @@ _(Click for larger view)_ </a>
 
 <a name='on-boarding'/>
 
-## On-Boarding a New User
+## Inviting a New User
 
-With the organization created, newly registered users can request membership. When a request is made, a notification will appear in your toolbar.
+Select the newly created organization, and you will be presented with an option to 'Invite' a new user. Follow the steps to complete the invitation, and an email will be sent, informing the new user that they are now able to register.
+
+Registered users can also request membership in existing organizations. When a request is made, a notification will appear in your toolbar.
 
 <a href="images/lg/rh admin toolbar.png">[[images/thumbnails/rh admin toolbar_tn.jpg]]
 _(Click for larger view)_ </a>
